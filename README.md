@@ -111,3 +111,6 @@ Después de subir un `.css`, `.js` o una imagen, borrar esas URLs de la caché:
 - `generador/paginas2.py`: 11 borradores de prioridad 2 y 3 más /quienes-somos/, escritos con el banco de 80 preguntas de Carlos (Google Doc «FAQ 2027 crmformeta.com») y sus fuentes.
 - Precios de Kommo: se usan los de la página para Latinoamérica (USD 20/30/45), según la pregunta 52 del banco.
 - Las 7 descripciones para Google quedaron propuestas en la tarea de Soporte de Carlos; se publican cuando las apruebe.
+- /documentacion/ tiene las 80 preguntas del banco de Carlos al final de la página, con fuentes y esquema FAQPage. Se regenera con `python3 generador/faq_documentacion.py` a partir de `contenido/banco-preguntas-carlos-2026-11-30.md`.
+- El home tiene 3 preguntas frecuentes nuevas del banco y esquema FAQPage. «¿Debo pagar mensualidades extra?» queda fuera del esquema hasta que Carlos apruebe el texto nuevo.
+- /ia-whatsapp-politicas-meta/ cita textual la sección 4.7 de los términos de Meta (última modificación 23-sep-2026).
