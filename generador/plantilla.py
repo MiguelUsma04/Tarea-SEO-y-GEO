@@ -36,6 +36,7 @@ CSS = """
 .gm-answer{background:rgba(3,255,144,.05);border-left:4px solid var(--color-accent-green);border-radius:8px;padding:22px 26px;font-family:var(--font-regular);font-size:1.08rem;line-height:1.7;color:#fff;margin-bottom:18px}
 .gm-more{font-family:var(--font-regular);color:#ddd;font-size:1.02rem;line-height:1.7}
 .gm-more p{margin:0 0 14px;line-height:1.7}
+.gm-more p.gm-src{font-size:.85rem;color:#aaa;line-height:1.5}
 .gm-more h3{font-family:var(--font-bold);color:var(--color-accent-green);font-size:1.15rem;margin:22px 0 10px}
 .gm-more ul,.gm-more ol{padding-left:22px;margin:0 0 14px}
 .gm-more ul{list-style:none;padding-left:0}
@@ -97,7 +98,7 @@ CONTACTO = f"""<section class="contact-section">
       <div class="contact-card location-card">
         <div class="contact-icon-top"><img src="/media/iconoplace.webp" alt="Ubicación"></div>
         <div class="contact-text-center">
-          <div class="loc-item"><img src="/media/us.png" class="flag" alt="USA"> <strong>Gmarketing USA LLC</strong><br><span class="small-address">Apto 3310, 31 SE 5th St, Miami, FL 33131</span></div>
+          <div class="loc-item"><img src="/media/us.png" class="flag" alt="USA"> <strong>Gmarketing USA LLC</strong><br><span class="small-address">848 Brickell Ave, Suite 950, Miami, FL 33131</span></div>
           <div class="loc-separator"></div>
           <div class="loc-item"><img src="/media/co.png" class="flag" alt="Colombia"> <strong>Gmarketing SAS</strong><br><span class="small-address">Calle 26N # 5AN -50, Cali-Colombia</span></div>
         </div>

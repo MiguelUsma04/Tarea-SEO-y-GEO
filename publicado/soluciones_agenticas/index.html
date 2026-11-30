@@ -356,7 +356,7 @@ footer{padding-block:28px 40px;font-size:13.5px;font-family:var(--code)}
 
 <section id="tracking" aria-labelledby="h-trk">
   <div class="sec-head">
-    <span class="price-tag add">Se suma a tu plan: 100 USD al mes</span>
+    <span class="price-tag add">Se suma a tu plan: 70 USD al mes</span>
     <h2 id="h-trk">Tracking GM™, el origen de cada lead y de cada venta</h2>
     <div class="lema">Rastrea, relaciona y rentabiliza.</div>
     <p>Conecta Kommo con Meta CAPI y Google Ads API. Cada lead queda en tu CRM con el anuncio, la campaña y el canal que lo trajo, y cada venta regresa a las plataformas como conversión.</p>
@@ -409,7 +409,7 @@ footer{padding-block:28px 40px;font-size:13.5px;font-family:var(--code)}
 
 <section id="kommopower" aria-labelledby="h-kp">
   <div class="sec-head">
-    <span class="price-tag add">Se suma a tu plan: 100 USD al mes</span>
+    <span class="price-tag add">Se suma a tu plan: 70 USD al mes</span>
     <h2 id="h-kp">KommoPower GM™, el reporte que le dice a tu equipo qué corregir</h2>
     <div class="lema">Supervisa, audita y reporta.</div>
     <p>Reportería y auditoría avanzada conectada a Kommo. Lee las conversaciones y mide cuánto tarda en responder la IA y cuánto cada persona, qué tan buenas son las respuestas, qué errores comete cada vendedor y cómo van los KPIs de ventas. Los criterios se ajustan a tu negocio.</p>
@@ -459,13 +459,120 @@ footer{padding-block:28px 40px;font-size:13.5px;font-family:var(--code)}
   </div>
 </section>
 
+<!-- GMarketing 2026-11: reportes reales en vivo (mismo bloque de komunidad10k.com) -->
+<section id="reportes" class="rvx" aria-labelledby="h-rv">
+  <style>
+    /* mobile first: base = celular; >=601px tablet; >=861px escritorio */
+    .rvx .sec-head p{max-width:62ch}
+    .rvx-tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 14px}
+    .rvx-tab{font:700 12px/1.25 var(--display);color:var(--ink);background:var(--bg);border:2px solid var(--ink);border-radius:999px;padding:9px 10px;cursor:pointer;min-height:44px;text-align:center}
+    .rvx-tab[aria-selected=true]{background:var(--green);color:var(--bg);border-color:var(--green)}
+    .rvx-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+    .rvx-browser{border:2px solid var(--ink);border-radius:var(--r);overflow:hidden;background:#05061a;box-shadow:5px 5px 0 var(--green)}
+    .rvx-bb{display:flex;align-items:center;gap:5px;padding:8px 10px;border-bottom:1px solid rgba(255,255,255,.18);font-size:12px}
+    .rvx-bb i{width:8px;height:8px;border-radius:50%;background:#3a3f78;flex:none}
+    .rvx-url{flex:1;min-width:0;margin-left:6px;background:var(--bg);border-radius:6px;padding:4px 8px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-family:var(--code);font-size:11px;color:#c9c9e6}
+    .rvx-bb a{white-space:nowrap;color:var(--green);font-weight:700;text-decoration:none}
+    .rvx-sec{display:flex;gap:6px;padding:8px 10px;overflow-x:auto;border-bottom:1px solid rgba(255,255,255,.18);scrollbar-width:thin}
+    .rvx-sec button{flex:none;font:600 12px var(--body);color:var(--ink);background:none;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:7px 11px;cursor:pointer;min-height:34px}
+    .rvx-sec button[aria-pressed=true]{background:var(--cyan);color:var(--bg);border-color:var(--cyan)}
+    .rvx-view{position:relative;aspect-ratio:4/5;background:#05061a}
+    .rvx-pan{position:absolute;inset:0;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch}
+    .rvx-pan img{display:block;height:100%;width:auto;max-width:none;transition:opacity .35s}
+    .rvx-view iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#fff}
+    .rvx-nav{position:absolute;top:50%;transform:translateY(-50%);width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(14,1,66,.85);color:#fff;font-size:17px;cursor:pointer;z-index:2}
+    .rvx-nav.p{left:8px}.rvx-nav.n{right:8px}
+    .rvx-cap{position:absolute;left:8px;bottom:8px;z-index:2;background:rgba(14,1,66,.9);border:1px solid rgba(255,255,255,.2);border-radius:8px;padding:4px 8px;font-size:11px;font-weight:600}
+    .rvx-cap::after{content:" · desliza ↔";opacity:.75;font-weight:400}
+    .rvx-view.vivo .rvx-cap::after{content:""}
+    .rvx-side{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+    .rvx-card{border:1px solid var(--ink);border-radius:var(--r);padding:10px 8px}
+    .rvx-card b{display:block;font-family:var(--display);font-size:18px;color:var(--green);line-height:1.1;margin-bottom:4px}
+    .rvx-card p{margin:0;font-size:12.5px;line-height:1.3}
+    @media (min-width:601px){
+      .rvx-tabs{display:flex;flex-wrap:wrap;margin-bottom:16px}
+      .rvx-tab{font-size:14px;padding:10px 18px}
+      .rvx-browser{box-shadow:8px 8px 0 var(--green)}
+      .rvx-bb{gap:6px;padding:10px 14px;font-size:13px}.rvx-bb i{width:10px;height:10px}
+      .rvx-url{margin-left:10px;padding:5px 10px;font-size:12px}
+      .rvx-sec{padding:10px 14px}.rvx-sec button{font-size:13px;padding:6px 12px}
+      .rvx-view{aspect-ratio:1376/868}
+      .rvx-pan{overflow:hidden}
+      .rvx-pan img{width:100%;object-fit:contain;object-position:center top}
+      .rvx-cap::after{content:""}
+      .rvx-nav{width:44px;height:44px;font-size:20px}.rvx-nav.p{left:10px}.rvx-nav.n{right:10px}
+      .rvx-cap{left:12px;bottom:12px;padding:6px 10px;font-size:13px}
+      .rvx-grid{gap:var(--gap)}
+      .rvx-side{gap:var(--gap)}
+      .rvx-card{border-width:2px;padding:16px}
+      .rvx-card b{font-size:26px;margin-bottom:6px}
+      .rvx-card p{font-size:15px;line-height:1.4}
+    }
+  </style>
+  <div class="sec-head">
+    <h2 id="h-rv">Reportes reales, en vivo</h2>
+    <p>Reportes de Carbora, un cliente con KommoPower GM y Tracking GM, tal como los ve el dueño del negocio. Pasa las secciones o ábrelos en vivo.</p>
+  </div>
+  <div class="rvx-tabs" role="tablist" aria-label="Ejemplos">
+    <button class="rvx-tab" role="tab" type="button" aria-selected="true" data-demo="0">Auditoría comercial con IA</button>
+    <button class="rvx-tab" role="tab" type="button" aria-selected="false" data-demo="1">Tracking y Meta CAPI</button>
+  </div>
+  <div class="rvx-grid">
+    <div class="rvx-browser">
+      <div class="rvx-bb"><i></i><i></i><i></i><span class="rvx-url" id="rvx-url"></span><a id="rvx-open" href="#" target="_blank" rel="noopener">Abrir en vivo ↗</a></div>
+      <div class="rvx-sec" id="rvx-sec" role="group" aria-label="Secciones del reporte"></div>
+      <div class="rvx-view">
+        <div class="rvx-pan" id="rvx-pan"><img id="rvx-img" alt=""></div>
+        <iframe id="rvx-frame" title="Reporte real en vivo" loading="lazy" hidden></iframe>
+        <button class="rvx-nav p" id="rvx-prev" type="button" aria-label="Sección anterior">‹</button>
+        <button class="rvx-nav n" id="rvx-next" type="button" aria-label="Sección siguiente">›</button>
+        <span class="rvx-cap" id="rvx-cap"></span>
+      </div>
+    </div>
+    <div class="rvx-side" id="rvx-side"></div>
+  </div>
+  <script>
+  (function(){
+    var A='/soluciones_agenticas/reportes/';
+    var DEMOS=[
+      {url:'https://auditoriacrmcarbora.netlify.app',shots:[['r-a1.jpg','Diagnóstico'],['r-a2.jpg','Resumen del periodo'],['r-a3.jpg','Asesoras'],['r-a4.jpg','Plan de acción']],
+       side:[['832','leads de un mes revisados por embudo, asesora y etapa'],['55 %','de los leads seguían sin asignar'],['8','acciones con responsable, fecha y KPI en el plan']]},
+      {url:'https://gmtracking.gmarketing.co/carbora/1528742c3406b869dca5a178/',shots:[['r-t1.jpg','Resultado de la publicidad'],['r-t2.jpg','De ver el anuncio a comprar'],['r-t3.jpg','Qué anuncios funcionan'],['r-t4.jpg','Kommo ↔ Meta']],
+       side:[['3.55x','ROAS con las ventas de Kommo enviadas a Meta'],['1.984','conversaciones de WhatsApp atribuidas a anuncios'],['8 ventas','cuadradas una por una entre Kommo y Meta']]}
+    ];
+    var $=function(i){return document.getElementById(i)};
+    var frame=$('rvx-frame'),img=$('rvx-img'),cur=0,shot=0,timer;
+    function marcar(sel){document.querySelectorAll('#rvx-sec button').forEach(function(b,j){b.setAttribute('aria-pressed',sel(b,j))})}
+    function pintar(){var d=DEMOS[cur],s=d.shots[shot];img.style.opacity=.2;img.onload=function(){img.style.opacity=1};
+      img.src=A+s[0];img.alt='Reporte real · '+s[1];$('rvx-cap').textContent=(shot+1)+'/'+d.shots.length+' · '+s[1];
+      marcar(function(b,j){return j===shot});var r=$('rvx-sec'),on=r.querySelectorAll('button')[shot];if(on)r.scrollLeft=on.offsetLeft-r.offsetLeft-10}
+    function ir(n){var L=DEMOS[cur].shots.length;shot=(n+L)%L;frame.hidden=true;$('rvx-pan').hidden=false;$('rvx-pan').scrollLeft=0;frame.parentNode.classList.remove('vivo');pintar()}
+    function auto(){clearInterval(timer);timer=setInterval(function(){ir(shot+1)},4500)}
+    function mostrar(i){cur=i;shot=0;var d=DEMOS[i];
+      document.querySelectorAll('.rvx-tab').forEach(function(b,j){b.setAttribute('aria-selected',j===i)});
+      $('rvx-url').textContent=d.url.replace('https://','');$('rvx-open').href=d.url;
+      $('rvx-sec').innerHTML=d.shots.map(function(x,j){return '<button type="button" data-s="'+j+'">'+x[1]+'</button>'}).join('')+'<button type="button" data-live="1">Interactivo en vivo</button>';
+      $('rvx-side').innerHTML=d.side.map(function(c){return '<div class="rvx-card"><b>'+c[0]+'</b><p>'+c[1]+'</p></div>'}).join('');
+      ir(0);auto()}
+    $('rvx-sec').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;clearInterval(timer);
+      if(b.dataset.live){frame.src=DEMOS[cur].url;frame.hidden=false;$('rvx-pan').hidden=true;frame.parentNode.classList.add('vivo');marcar(function(x){return x===b});$('rvx-cap').textContent='En vivo';return}
+      ir(+b.dataset.s)});
+    $('rvx-pan').addEventListener('touchstart',function(){clearInterval(timer)},{passive:true});
+    $('rvx-prev').addEventListener('click',function(){clearInterval(timer);ir(shot-1)});
+    $('rvx-next').addEventListener('click',function(){clearInterval(timer);ir(shot+1)});
+    document.querySelectorAll('.rvx-tab').forEach(function(b){b.addEventListener('click',function(){clearInterval(timer);mostrar(+b.dataset.demo)})});
+    mostrar(0);
+  })();
+  </script>
+</section>
+
 <section id="planes" aria-labelledby="h-pl">
   <div class="sec-head"><h2 id="h-pl">Arma tu plan</h2><p>Elige las soluciones y la forma de pago. El valor se actualiza al instante.</p></div>
   <div class="builder">
     <form class="opts" id="plan" onsubmit="return false">
       <label class="opt fixed"><input type="checkbox" id="o-n8x" checked disabled><span><b>N8X™</b><small>Agente de IA. Es la base de todos los planes.</small></span><span class="p">200 USD</span></label>
-      <label class="opt"><input type="checkbox" id="o-trk" checked><span><b>Tracking GM™</b><small>El origen de cada lead y cada venta.</small></span><span class="p">+ 100 USD</span></label>
-      <label class="opt"><input type="checkbox" id="o-kp" checked><span><b>KommoPower GM™</b><small>Reportes, plan de acción y reunión mensual.</small></span><span class="p">+ 100 USD</span></label>
+      <label class="opt"><input type="checkbox" id="o-trk" checked><span><b>Tracking GM™</b><small>El origen de cada lead y cada venta.</small></span><span class="p">+ 70 USD</span></label>
+      <label class="opt"><input type="checkbox" id="o-kp" checked><span><b>KommoPower GM™</b><small>Reportes, plan de acción y reunión mensual.</small></span><span class="p">+ 70 USD</span></label>
       <div class="seg" role="radiogroup" aria-label="Forma de pago">
         <label><input type="radio" name="pago" id="pg-m" value="m" checked>Mensual<small>mes a mes</small></label>
         <label><input type="radio" name="pago" id="pg-s" value="s">Semestral<small>ahorras 25%</small></label>
@@ -474,10 +581,9 @@ footer{padding-block:28px 40px;font-size:13.5px;font-family:var(--code)}
     </form>
     <div class="total" aria-live="polite">
       <div class="name" id="r-name">N8X + Tracking GM + KommoPower GM</div>
-      <div class="amt"><span id="r-amt">$400</span><small id="r-per">USD al mes</small></div>
+      <div class="amt"><span id="r-amt">$300</span><small id="r-per">USD al mes</small></div>
       <ul>
         <li id="r-eq">Pagas mes a mes y cancelas cuando quieras.</li>
-        <li id="r-sup">Soporte incluido: 5 horas al mes.</li>
         <li>Hora adicional de soporte: 50 USD.</li>
       </ul>
       <button class="btn" id="copy" type="button">Copiar mi selección</button>
@@ -486,15 +592,14 @@ footer{padding-block:28px 40px;font-size:13.5px;font-family:var(--code)}
   </div>
   <div class="tbl">
     <table>
-      <tr><th>Plan</th><th>Mensual</th><th>Semestral</th><th>Anual</th><th>Soporte incluido</th></tr>
-      <tr data-k="0"><td>N8X™</td><td class="m">$200</td><td class="n">$900</td><td class="n">$1.200</td><td>2 horas al mes</td></tr>
-      <tr data-k="t"><td>N8X™ + Tracking GM™</td><td class="m">$300</td><td class="n">$1.350</td><td class="n">$1.800</td><td>4 horas al mes</td></tr>
-      <tr data-k="k"><td>N8X™ + KommoPower GM™</td><td class="m">$300</td><td class="n">$1.350</td><td class="n">$1.800</td><td>4 horas al mes</td></tr>
-      <tr data-k="tk" class="sel"><td>N8X™ + Tracking GM™ + KommoPower GM™</td><td class="m">$400</td><td class="n">$1.800</td><td class="n">$2.400</td><td>5 horas al mes</td></tr>
+      <tr><th>Plan</th><th>Mensual</th><th>Semestral</th><th>Anual</th></tr>
+      <tr data-k="0"><td>N8X™</td><td class="m">$200</td><td class="n">$900</td><td class="n">$1.200</td></tr>
+      <tr data-k="t"><td>N8X™ + Tracking GM™</td><td class="m">$270</td><td class="n">$1.215</td><td class="n">$1.620</td></tr>
+      <tr data-k="k"><td>N8X™ + KommoPower GM™</td><td class="m">$270</td><td class="n">$1.215</td><td class="n">$1.620</td></tr>
+      <tr data-k="tk" class="sel"><td>N8X™ + Tracking GM™ + KommoPower GM™</td><td class="m">$300</td><td class="n">$1.350</td><td class="n">$1.800</td></tr>
     </table>
   </div>
   <p class="note" style="margin-top:12px">Valores en USD. El soporte incluye reuniones, acompañamiento y ajustes.</p>
-  <p class="cut">Activa antes del 31 de octubre de 2026 y tu tarifa queda congelada por 12 meses. Desde el 1 de noviembre, las soluciones en demostración que no tengan plan activo se desactivan.</p>
 </section>
 
 <section aria-labelledby="h-st">
@@ -568,12 +673,11 @@ footer{padding-block:28px 40px;font-size:13.5px;font-family:var(--code)}
   function calc(){
     var t = $('o-trk').checked, k = $('o-kp').checked;
     var p = pay[document.querySelector('input[name=pago]:checked').value];
-    var monthly = 200 + (t ? 100 : 0) + (k ? 100 : 0), total = monthly * p.months * p.f, hours = (t && k) ? 5 : (t || k) ? 4 : 2;
+    var monthly = (t && k) ? 300 : (t || k) ? 270 : 200, total = monthly * p.months * p.f;
     var name = 'N8X' + (t ? ' + Tracking GM' : '') + (k ? ' + KommoPower GM' : '');
     $('r-name').textContent = name; $('r-amt').textContent = fmt(total); $('r-per').textContent = p.per;
     $('r-eq').textContent = p.months === 1 ? 'Pagas mes a mes y cancelas cuando quieras.'
       : 'Equivale a ' + fmt(total / p.months) + ' USD al mes. Ahorras ' + fmt(monthly * p.months - total) + ' USD frente al pago mes a mes.';
-    $('r-sup').textContent = 'Soporte incluido: ' + hours + (hours === 1 ? ' hora' : ' horas') + ' al mes.';
     var key = (t ? 't' : '') + (k ? 'k' : '') || '0';
     document.querySelectorAll('tr[data-k]').forEach(function(r){ r.classList.toggle('sel', r.dataset.k === key); });
     msg = 'Hola, quiero activar el plan ' + name + ' con pago ' + p.word + ' (' + fmt(total).slice(1) + ' ' + p.per + ').';

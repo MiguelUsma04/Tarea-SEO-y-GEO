@@ -20,7 +20,7 @@ LEGALES = [
         "lead": "Tenemos un especial cuidado en el tratamiento de los datos. Todo el personal con acceso a datos de carácter personal ha recibido la formación necesaria para mantener la total confidencialidad e integridad de los datos de acuerdo a la ley de protección de datos.",
         "sections": [
             {"q": "¿Quién es responsable de los datos?", "faq": False,
-             "a": "<strong>Gmarketing S.A.S.</strong>, Calle 26N # 5AN-50, Cali, Colombia, y <strong>Gmarketing USA LLC</strong>, 31 SE 5th St, Apto 3310, Miami, FL 33131, EE. UU. Correo: <a href=\"mailto:comercial@gmarketing.co\">comercial@gmarketing.co</a>. Teléfono y WhatsApp: +57 321 6319137."},
+             "a": "<strong>Gmarketing S.A.S.</strong>, Calle 26N # 5AN-50, Cali, Colombia, y <strong>Gmarketing USA LLC</strong>, 848 Brickell Ave, Suite 950, Miami, FL 33131, EE. UU. Correo: <a href=\"mailto:comercial@gmarketing.co\">comercial@gmarketing.co</a>. Teléfono y WhatsApp: +57 321 6319137."},
             {"q": "¿Cómo consulto, corrijo o elimino mis datos?", "faq": False,
              "a": "Escribe a <a href=\"mailto:comercial@gmarketing.co\">comercial@gmarketing.co</a> con tu nombre, el teléfono o correo con el que te registraste y la solicitud: consulta, corrección o eliminación."},
         ],

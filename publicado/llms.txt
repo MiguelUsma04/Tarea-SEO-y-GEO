@@ -1,6 +1,6 @@
 # CRMformeta (Gmarketing)
 
-> CRMformeta es el sitio de Gmarketing S.A.S. (Cali, Colombia) y Gmarketing USA LLC (Miami, EE. UU.), partner oficial de Kommo CRM. Implementa Kommo CRM para equipos comerciales B2C de 3 a 20 vendedores que reciben leads por WhatsApp, Instagram, Facebook y formularios web, con la metodología Kommo10X, agentes de IA en n8n y medición de conversiones con la API de Conversiones de Meta.
+> CRMformeta es el sitio de Gmarketing S.A.S. (Cali, Colombia) y Gmarketing USA LLC (Miami, EE. UU.), Gold Partner de Kommo CRM desde 2020. Trabaja desde 2014: más de 530 empresas atendidas, más de 265 con Kommo CRM, en 14 países (Colombia, México, Ecuador, Honduras, República Dominicana, Argentina, Bolivia, Chile, Costa Rica, Guatemala, Uruguay, Venezuela, España y Estados Unidos). Implementa Kommo CRM para equipos comerciales B2C de 3 a 20 vendedores que reciben leads por WhatsApp, Instagram, Facebook y formularios web, con la metodología Kommo10X, agentes de IA en n8n y medición de conversiones con la API de Conversiones de Meta.
 
 ## Servicios
 
@@ -26,6 +26,6 @@
 - Correo: comercial@gmarketing.co
 - Teléfono y WhatsApp: +57 321 6319137
 - Gmarketing S.A.S.: Calle 26N # 5AN-50, Cali, Colombia
-- Gmarketing USA LLC: 31 SE 5th St, Apto 3310, Miami, FL 33131, EE. UU.
+- Gmarketing USA LLC: 848 Brickell Ave, Suite 950, Miami, FL 33131, EE. UU.
 - Perfil de partner en Kommo: https://www.kommo.com/es/socios/encontrar-socio/gmarketing-s-a-s-gmarketing-usa-llc/
 - Sitio corporativo: https://gmarketing.co/
