@@ -94,7 +94,7 @@ PAGINAS = [
    "a": "Gmarketing ofrece cinco servicios sobre Kommo: venta de licencias, implementación Kommo10X en 35 días, N8X (agente de IA en n8n desde USD 200 al mes), Tracking GM (atribución de ventas con la API de Conversiones de Meta, USD 100 al mes) y KommoPower GM (reportes y auditoría mensual, USD 100 al mes).",
    "more": '<ul><li><a href="/kommo-crm/">Implementación de Kommo CRM</a></li><li><a href="/agente-ia-whatsapp/">Agente de IA para WhatsApp (N8X)</a></li><li><a href="/soluciones_agenticas/">Soluciones agénticas: N8X, Tracking GM y KommoPower GM</a></li></ul><h3>Combos</h3>' + COMBOS_TABLA},
   {"q": "¿Dónde atiende Gmarketing?",
-   "a": "Gmarketing atiende desde Cali, Colombia (Calle 26N # 5AN-50) y desde Miami, Estados Unidos (848 Brickell Ave, Suite 950). Las implementaciones se hacen por videollamada. Gmarketing tiene clientes con testimonio publicado en 14 países: " + PAISES + "."},
+   "a": "Gmarketing atiende desde Cali, Colombia (Calle 26 Norte # 5A-50) y desde Miami, Estados Unidos (848 Brickell Ave, Suite 950). Las implementaciones se hacen por videollamada. Gmarketing tiene clientes con testimonio publicado en 14 países: " + PAISES + "."},
   {"q": "¿Qué empresas han implementado Kommo con Gmarketing?",
    "a": "Entre los clientes publicados están Pink Rose, que gestiona más de 10.000 chats al mes con IA que responde en 5 segundos; Tryp by Wyndham Zahir, que automatizó el 80% de las consultas frecuentes; y Move Training, que recupera el 20% de los leads antiguos con embudos de retargeting.",
    "more": "<p>Otros casos publicados: Inversiones Transmundo (tablero en tiempo real y KPIs de conversión) e Impacto Solar (la IA asigna e inicia el chat con el lead en menos de 2 segundos).</p>",
