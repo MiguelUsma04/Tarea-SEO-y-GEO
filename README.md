@@ -104,3 +104,10 @@ crmformeta.com pasa por Cloudflare (cuenta GMARKETING LLC). Cloudflare guarda es
 Después de subir un `.css`, `.js` o una imagen, borrar esas URLs de la caché:
 - Con Claude: conector de Cloudflare (autorizado el 30-nov-2026), `POST /zones/4d217b6808bf55c868ffb1da1edfa3cc/purge_cache` con `{"files": ["https://crmformeta.com/style.css"]}`.
 - A mano: Cloudflare → crmformeta.com → Caching → Configuration → Custom Purge.
+
+## Avance 30-nov-2026
+
+- Datos oficiales de Carlos aplicados en todo el sitio: Gold Partner desde 2020, 530 empresas desde 2014, 265 implementaciones de Kommo, 14 países, direcciones Calle 26 Norte # 5A-50 (Cali) y 848 Brickell Ave, Suite 950 (Miami), un solo enlace al perfil de partner en Kommo.
+- `generador/paginas2.py`: 11 borradores de prioridad 2 y 3 más /quienes-somos/, escritos con el banco de 80 preguntas de Carlos (Google Doc «FAQ 2027 crmformeta.com») y sus fuentes.
+- Precios de Kommo: se usan los de la página para Latinoamérica (USD 20/30/45), según la pregunta 52 del banco.
+- Las 7 descripciones para Google quedaron propuestas en la tarea de Soporte de Carlos; se publican cuando las apruebe.

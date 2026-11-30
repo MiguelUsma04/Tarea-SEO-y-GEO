@@ -14,8 +14,8 @@ import html as h
 
 BASE = "https://crmformeta.com"
 ORG = {"@id": f"{BASE}/#organization"}
-HOY = "2026-11-25"
-HOY_TXT = "25 de noviembre de 2026"
+HOY = "2026-11-30"
+HOY_TXT = "30 de noviembre de 2026"
 GA4 = "G-R05L91RDJD"
 GTM = "GTM-TPMR57QR"
 AGENDA = "/kommo10x/agenda/"

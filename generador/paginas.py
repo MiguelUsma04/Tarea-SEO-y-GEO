@@ -4,8 +4,6 @@ Regla: solo datos ya publicados en crmformeta.com o en el estudio de keywords.
 Todo lo demás va en 'pend' (bloque amarillo visible) para Carlos.
 """
 
-PRECIO_KOMMO = "Precios de Kommo: el sitio de Gmarketing usa USD 20, 30 y 45; kommo.com/pricing mostró USD 25 (Base), 35 y 45 el 30-nov-2026. Carlos confirma cuál se publica antes de quitar el borrador."
-
 COMBOS_TABLA = """<div class=\"tbl\"><table><tr><th>Combo</th><th>Mensual</th><th>Semestral</th><th>Anual</th><th>Descuento</th></tr>
 <tr><td>N8X + Tracking GM</td><td>USD 270</td><td>USD 1.215</td><td>USD 1.620</td><td>10%</td></tr>
 <tr><td>N8X + KommoPower GM</td><td>USD 270</td><td>USD 1.215</td><td>USD 1.620</td><td>10%</td></tr>
@@ -70,7 +68,7 @@ PAGINAS = [
   {"q": "¿Qué plan de Kommo necesito?", "id": "planes",
    "a": "La mayoría de equipos que venden por WhatsApp con salesbots necesitan el plan Avanzado, desde USD 30 por usuario al mes. Desde junio de 2026 el plan también depende de los leads activos, los canales conectados, las automatizaciones, el uso de IA y las integraciones. En el diagnóstico revisamos esos seis factores antes de comprar.",
    "more": LICENCIAS_TABLA,
-   "pend": [PRECIO_KOMMO, "Carlos: validar la frase «la mayoría de equipos… necesitan el plan Avanzado»."]},
+   "pend": []},
  ],
  "related": [("/partner-kommo-colombia/", "Partner de Kommo en Colombia"), ("/agente-ia-whatsapp/", "Agente de IA para WhatsApp"), ("/whatsapp-multiagente/", "WhatsApp multiagente para empresas")],
 },
@@ -78,7 +76,7 @@ PAGINAS = [
 {
  "slug": "/partner-kommo-colombia/", "hl": "Partner de Kommo", "crumb": "Partner de Kommo en Colombia", "kind": "service",
  "title": "Partner de Kommo en Colombia: Gmarketing (Cali y Miami)",
- "desc": "Gmarketing es partner oficial de Kommo con oficinas en Cali y Miami. Vende licencias, implementa Kommo con WhatsApp API e IA y opera Kommo por suscripción mensual.",
+ "desc": "Gmarketing es Gold Partner de Kommo desde 2020, con oficinas en Cali y Miami. Vende licencias, implementa Kommo con WhatsApp API e IA y opera Kommo cada mes.",
  "h1": "Partner de Kommo en Colombia: Gmarketing",
  "lead": "Gmarketing S.A.S. (Cali) y Gmarketing USA LLC (Miami) son Gold Partner de Kommo desde 2020. Desde 2014 Gmarketing ha acompañado a más de 530 empresas, y 265 de ellas implementaron Kommo con el equipo. Venden licencias, implementan Kommo con WhatsApp Business API e IA, y operan cuentas de Kommo con planes mensuales.",
  "service": {"name": "Partner de Kommo en Colombia", "type": "Reseller e implementador de Kommo CRM",
@@ -109,7 +107,7 @@ PAGINAS = [
  "desc": "Comparativa de Kommo y Leadsales: canales, automatización, IA, precios por usuario y para qué tipo de equipo comercial conviene cada uno.",
  "h1": "Kommo vs Leadsales: cuál conviene para vender por WhatsApp",
  "lead": "Kommo conviene a equipos que atienden por WhatsApp, Instagram, Facebook y web en una sola bandeja y necesitan automatizar con salesbots, IA e integraciones. Leadsales es un CRM enfocado en WhatsApp que se cobra por plan e incluye de 3 a 5 usuarios. La decisión depende de cuántos canales usas, de cuántos asesores tienes y de cuánto quieres automatizar.",
- "pend_top": ["Datos de Leadsales tomados de leadsales.io el 30-nov-2026. Carlos revisa la tabla antes de publicar.", PRECIO_KOMMO],
+ "pend_top": ["Datos de Leadsales tomados de leadsales.io el 30-nov-2026. Carlos revisa la tabla antes de publicar."],
  "sections": [
   {"q": "¿Cuál es la diferencia principal entre Kommo y Leadsales?",
    "a": "La diferencia principal está en los canales y la automatización. Kommo reúne WhatsApp, Instagram, Facebook Messenger, correo y formularios web en una bandeja, con embudos automáticos, salesbots, agentes de IA y API abierta. Leadsales conecta WhatsApp, Messenger, Instagram y TikTok (beta), cobra su agente de IA aparte y no publica API ni webhooks.",
@@ -130,7 +128,7 @@ PAGINAS = [
    "pend": ["Carlos: agregar un caso de cliente por sector (clínica, inmobiliaria, rentadora) con autorización."]},
   {"q": "¿Cuánto cuesta cada uno?",
    "a": "Kommo cuesta desde USD 20 por usuario al mes en el plan Básico, USD 30 en Avanzado y USD 45 en Pro, con compra mínima de 6 meses. Leadsales cobra por plan: USD 97 al mes con 3 usuarios, USD 133 con 4 y USD 247 con 5; con pago anual baja a USD 77,60, 106,40 y 197,60 al mes.",
-   "pend": [PRECIO_KOMMO]},
+   "pend": []},
  ],
  "related": [("/blog/mejor-crm-whatsapp/", "Mejor CRM para WhatsApp en 2026"), ("/kommo-crm/", "Implementación de Kommo CRM"), ("/whatsapp-multiagente/", "WhatsApp multiagente")],
 },
@@ -141,7 +139,7 @@ PAGINAS = [
  "desc": "Siete criterios para elegir un CRM para WhatsApp en 2026: API oficial, multiagente, embudos, automatización, IA, integraciones y precio por usuario.",
  "h1": "Mejor CRM para WhatsApp en 2026: cómo elegir",
  "lead": "Un CRM para WhatsApp debe conectarse a la API oficial de WhatsApp Business, repartir chats entre varios asesores, mover cada lead por un embudo y medir resultados por vendedor. Gmarketing recomienda Kommo y es partner oficial; esta guía explica los criterios para que compares con cualquier alternativa.",
- "pend_top": ["Tabla armada con los sitios oficiales de cada proveedor el 30-nov-2026. Carlos la revisa antes de publicar.", PRECIO_KOMMO],
+ "pend_top": ["Tabla armada con los sitios oficiales de cada proveedor el 30-nov-2026. Carlos la revisa antes de publicar."],
  "sections": [
   {"q": "¿Qué debe tener un CRM para WhatsApp?",
    "a": "Un CRM para WhatsApp debe tener siete cosas: conexión a la API oficial de WhatsApp Business, bandeja multiagente, embudo de ventas por etapas, automatizaciones y bots, IA para responder y resumir, integraciones con formularios y anuncios, y reportes por vendedor. Sin la API oficial, el número corre riesgo de bloqueo.",
@@ -159,7 +157,7 @@ PAGINAS = [
 <tr><td>Bots y automatización</td><td>Salesbot desde Avanzado</td><td>Leadbot y seguimiento automático</td><td>Automatizaciones y chatbots</td><td>Chatbots; el constructor avanzado se paga aparte</td><td>Workflows desde Growth</td><td>Workflows desde Starter</td></tr>
 <tr><td>IA</td><td>Créditos en todos los planes; agentes desde Avanzado</td><td>Lead Agent pagado aparte</td><td>Créditos pagados aparte</td><td>Agentes de IA</td><td>AI Assist desde Starter; agentes desde Growth</td><td>Créditos y Agent Builder desde Starter</td></tr>
 <tr><td>Formularios y anuncios</td><td>Facebook Lead Forms y formularios web</td><td>No lo publica</td><td>Lead Ads de Facebook e Instagram</td><td>No lo publica</td><td>Sin Lead Ads nativo</td><td>Lead Ads de Facebook y Google en todos los planes</td></tr>
-<tr><td>Precio de entrada</td><td>USD 25 por usuario al mes (Base), mínimo 6 meses</td><td>USD 77,60 al mes con pago anual, 3 usuarios</td><td>39 por asiento al mes con pago anual</td><td>14 € por agente al mes, más WhatsApp desde 20 € al mes</td><td>USD 79 al mes con pago anual, 5 usuarios</td><td>Starter desde USD 7 por asiento; WhatsApp exige Professional</td></tr>
+<tr><td>Precio de entrada</td><td>USD 20 por usuario al mes (Básico, precio para Latinoamérica), mínimo 6 meses</td><td>USD 77,60 al mes con pago anual, 3 usuarios</td><td>39 por asiento al mes con pago anual</td><td>14 € por agente al mes, más WhatsApp desde 20 € al mes</td><td>USD 79 al mes con pago anual, 5 usuarios</td><td>Starter desde USD 7 por asiento; WhatsApp exige Professional</td></tr>
 </table></div>
 <p>Dónde otro CRM supera a Kommo: Callbell cuesta menos por agente; Leadsales y Respond.io incluyen varios usuarios en el plan de entrada; HubSpot sincroniza Lead Ads de Google y Facebook en todos sus planes; Clientify y HubSpot traen herramientas de marketing como landings y correo. Ningún precio incluye los mensajes que cobra Meta.</p><p class="gm-src">Fuentes consultadas el 30-nov-2026: <a href="https://www.kommo.com/pricing/" target="_blank" rel="noopener">Kommo</a>, <a href="https://leadsales.io/precios" target="_blank" rel="noopener">Leadsales</a>, <a href="https://clientify.com/precios" target="_blank" rel="noopener">Clientify</a>, <a href="https://www.callbell.eu/es/precios/" target="_blank" rel="noopener">Callbell</a>, <a href="https://respond.io/pricing" target="_blank" rel="noopener">Respond.io</a>, <a href="https://www.hubspot.com/pricing/sales" target="_blank" rel="noopener">HubSpot</a>, <a href="https://knowledge.hubspot.com/inbox/connect-whatsapp-to-the-conversations-inbox" target="_blank" rel="noopener">HubSpot WhatsApp</a>.</p>"""},
   {"q": "¿Cuánto cuesta un CRM para WhatsApp?",

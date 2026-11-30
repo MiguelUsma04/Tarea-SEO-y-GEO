@@ -2,6 +2,8 @@ import os,sys,re,json
 sys.path.insert(0,os.path.dirname(__file__))
 from plantilla import render,_txt
 from paginas import PAGINAS
+from paginas2 import PAGINAS2
+PAGINAS = PAGINAS + PAGINAS2
 OUT=os.path.join(os.path.dirname(__file__),'..','publicado')
 for p in PAGINAS:
     html=render(p)
