@@ -97,3 +97,10 @@ Hallazgos del rastreo de texto (tarea de Carlos):
 - Las tarifas están dentro del HTML (`const EMBEDDED`, rate card de Meta tomado el 2-sep-2026). **No se actualizan solas.** Meta cambia tarifas el 1 de enero, abril, julio y octubre: revisar developers.facebook.com/docs/whatsapp/pricing antes del 1-ene-2027 y actualizar `EMBEDDED`.
 - Tarifas de Colombia en USD desde el 1-oct-2026: marketing 0,0125; utilidad, autenticación y servicio 0,0008 (primeros 1.000 de servicio al mes gratis).
 - Corregido el borrador /blog/precios-whatsapp-api-2026/: tenía 0,0459 y 0,0029, que eran dírhams de Emiratos (AED), no dólares.
+
+## Caché de Cloudflare
+
+crmformeta.com pasa por Cloudflare (cuenta GMARKETING LLC). Cloudflare guarda estilos, scripts e imágenes por varios días; el HTML no.
+Después de subir un `.css`, `.js` o una imagen, borrar esas URLs de la caché:
+- Con Claude: conector de Cloudflare (autorizado el 30-nov-2026), `POST /zones/4d217b6808bf55c868ffb1da1edfa3cc/purge_cache` con `{"files": ["https://crmformeta.com/style.css"]}`.
+- A mano: Cloudflare → crmformeta.com → Caching → Configuration → Custom Purge.

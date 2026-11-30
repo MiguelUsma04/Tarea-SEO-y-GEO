@@ -55,4 +55,4 @@ Cambios aplicados al home (`publicado/index.html`, `publicado/script.js`, `publi
 
 Pendiente: el resto del bloqueo en celular (TBT ~2,3 s) viene de Google Tag Manager (contenedor GTM-TPMR57QR, que además carga G-PGTRZE5XDF) y del píxel de Facebook. Revisar las etiquetas del contenedor con quien lo administra.
 
-Caché: Cloudflare (cuenta de Gmarketing) guarda `style.css`; al cambiarlo, subir el número de versión en el `<link>` del home (`style.css?v=...`), porque desde la API de Hostinger no se puede purgar Cloudflare.
+Caché: Cloudflare (cuenta GMARKETING LLC, zona crmformeta.com `4d217b6808bf55c868ffb1da1edfa3cc`) guarda `style.css`, `script.js` e imágenes. Desde el 30-nov-2026 el conector de Cloudflare de Claude está autorizado: después de subir un CSS, JS o imagen, purgar esas URLs con `POST /zones/{zona}/purge_cache` y `{"files": [...]}`. Si no hay conector, subir el número de versión en el `<link>` (`style.css?v=...`).
