@@ -1,0 +1,739 @@
+<!doctype html>
+<html>
+
+<head>
+
+  <!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-KDR22VB');</script>
+  <!-- End Google Tag Manager -->
+
+
+  <!-- BASIC -->
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GMARKETING - KOMMO CRM - 🥇 INCREMENTAR VENTAS EQUIPOS COMERCIALES 🥇 - MEJORAR VENTAS ⭐⭐⭐⭐⭐ 🚀 </title>
+  <!-- OTHER META -->
+  <meta name="keywords" content="kommo crm, incrementar ventas, mejora equipo comercial">
+  <meta name="description"
+    content=" 🥇Estas buscando incrementar las ventas de tu equipo comercial?. Gmarketing LLC es una de las agencias 
+				de marketing digital especializada en la mejora de los procesos comerciales de tu equipo de ventas con nuestra metodología de implementación de KommoCRM ">
+  <meta name="author" content="GMARKETING">
+  <meta name="google-site-verification" content="9osRvj2ptUreOnKbg46dXDibick563_jon4SMXDNcM0">
+
+  <!-- FAVICON -->
+  <link rel="apple-touch-icon" href="media/favicon.ico">
+  <link rel="icon" href="media/favicon.ico">
+
+  <!-- INDICATIVO TEL -->
+  <link rel="stylesheet" href="intlTelInput.css">
+  <script src="intlTelInput.min.js"></script>
+
+  <!-- WEB FONTS  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap" rel="stylesheet">
+
+  <!-- THEME STYLE CSS -->
+  <link rel="stylesheet" href="style.css">
+  <!-- JQUEY CSS -->
+  <script src="https://code.jquery.com/jquery-2.1.4.min.js"></script>
+  <!-- OWL CAROUSEL CSS -->
+  <link rel="stylesheet" type="text/css" href="owl.carousel.min.css">
+  <!-- OWL CAROUSEL JS -->
+  <script src="owl.carousel.js"></script>
+
+  <!-- RECAPTCHA -->
+  <script src='https://www.google.com/recaptcha/api.js'></script>
+
+  <style>
+    .popup-overlay {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.8);
+      z-index: 1000;
+      justify-content: center;
+      align-items: center;
+    }
+    .popup-overlay.show-popup {
+      display: flex;
+    }
+    .popup-content {
+      background: #0e0142;
+      padding: 30px 40px;
+      border-radius: 10px;
+      border: 2px solid #03FF90;
+      color: white;
+      text-align: center;
+      position: relative;
+      width: 90%;
+      max-width: 500px;
+      box-shadow: 0 0 20px rgba(3, 255, 144, 0.5);
+    }
+    .popup-content .close-btn {
+      position: absolute;
+      top: 10px;
+      right: 15px;
+      font-size: 30px;
+      color: #fff;
+      cursor: pointer;
+      line-height: 1;
+    }
+    .popup-content h2 {
+      color: #03FF90;
+      font-family: 'monse', sans-serif;
+      margin-bottom: 20px;
+    }
+    .popup-form-group {
+      margin-bottom: 15px;
+      text-align: left;
+    }
+    .popup-form-group input, .popup-form-group select {
+      width: 100%;
+      padding: 10px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      background-color: #f1f1f1;
+      box-sizing: border-box;
+      font-family: inherit;
+      font-size: 1em;
+      color: #333;
+    }
+    .popup-content button[type="submit"] {
+      background: #03ff90;
+      color: black;
+      border: none;
+      padding: 12px 30px;
+      font-size: 18px;
+      font-weight: bold;
+      text-transform: uppercase;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      width: 100%;
+    }
+    .popup-content button[type="submit"]:hover {
+      background: #0faab6;
+      color: white;
+    }
+    #thank-you-view {
+      display: none;
+    }
+    #thank-you-view p {
+      font-size: 1.1em;
+      margin-bottom: 25px;
+    }
+    #thank-you-view .agenda {
+        text-decoration: none;
+    }
+    .iti__country-list, .iti__selected-dial-code {
+      color: #000;
+    }
+    .iti {
+        width: 100%;
+    }
+  </style>
+
+  <script>
+    (function() {
+      'use strict';
+      
+      // Función para obtener parámetros de la URL
+      function getURLParameter(name) {
+        var url = window.location.href;
+        name = name.replace(/[\[\]]/g, '\\$&');
+        var regex = new RegExp('[?&]' + name + '(=([^&#]*)|&|#|$)');
+        var results = regex.exec(url);
+        if (!results) return null;
+        if (!results[2]) return '';
+        return decodeURIComponent(results[2].replace(/\+/g, ' '));
+      }
+      
+      // Funciones para manejar cookies y guardar UTMs
+      function setCookie(name, value, days) {
+        var expires = "";
+        if (days) {
+          var date = new Date();
+          date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
+          expires = "; expires=" + date.toUTCString();
+        }
+        document.cookie = name + "=" + (value || "") + expires + "; path=/";
+      }
+      
+      function getCookie(name) {
+        var nameEQ = name + "=";
+        var ca = document.cookie.split(';');
+        for (var i = 0; i < ca.length; i++) {
+          var c = ca[i];
+          while (c.charAt(0) == ' ') c = c.substring(1, c.length);
+          if (c.indexOf(nameEQ) == 0) return c.substring(nameEQ.length, c.length);
+        }
+        return null;
+      }
+      
+      var utmParameters = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'gclid', 'fbclid'];
+      
+      // Guardar parámetros al cargar
+      utmParameters.forEach(function(param) {
+        var value = getURLParameter(param);
+        if (value) { setCookie(param, value, 30); }
+      });
+      
+      // Función global para enviarlos en el AJAX
+      window.getAllUTMs = function() {
+        var utms = {};
+        utmParameters.forEach(function(param) {
+          var value = getCookie(param);
+          if (value) { utms[param] = value; }
+        });
+        return utms;
+      };
+    })();
+  </script>
+
+
+    <script src="gm-turnstile.js?v=20261111b" defer></script>
+</head>
+
+<body>
+
+  <!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KDR22VB"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
+  <header class="headerdiv">
+
+    <div class="section-padding2 animated-border" style="background: #0e0142; ">
+<div class="container"> 
+    <div class="meddiv80 "> 
+      <div class="titleform">
+
+        <div class="titleform-txt">
+
+          <h1><span> ESTÁS A PUNTO DE CUMPLIR </span><b style="color: #03FF90;"> TUS  OBJETIVOS</b>
+            <span>
+            </span>
+          </h1>
+  
+        </div>
+		    </div>
+			 </div></div>
+	</div>
+
+  </header>
+
+
+
+  <div class="banner section">
+
+    <div class="meddiv80 vertam">
+
+      <!-- <img src="media/banner.webp" class="img-ban" alt=""> -->
+
+      <div class="titleform">
+
+        <div class="titleform-txt">  
+		  
+		  <h2 style="font-size: 25px; font-family: monse ; ">  
+            <span>Agenda una reunión con nosotros</span> para obtener un diagnóstico personalizado y descubrir<span> cómo nuestra metodología</span>
+			<br> <span style="color: white ; box-shadow: inset 0 -.6em #0faab6">puede impulsar tus resultados. </span>
+          </h2>
+            <h2 class="nomayus">
+            No esperes más, <span>¡Agenda ahora y duplica tus ventas!</span>  con un retorno de inversión mínimo del <span>300% </span>de manera constante. 
+			con nuestra metodologia garantizada por contrato!💼  ⏱️   😊   📈</span>
+
+
+
+          </h2>
+
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <div class="meddiv80 vertam single-process-inner grow">
+      <div style="padding:50.25% 0 0 0;position:relative; margin: 0 auto; text-align: center; cursor: pointer;"><iframe
+          src="https://player.vimeo.com/video/866810264?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479"
+          frameborder="0" allow="autoplay; fullscreen; picture-in-picture"
+          style="position:absolute;top:0;left:0;right: 0;width:90%;height:100%; margin: 0 auto; text-align: center; cursor: pointer;"
+          title="Carlos2"></iframe></div>
+      <script src="https://player.vimeo.com/api/player.js"></script>
+
+      <br>
+
+    </div>
+
+    <div class="meddiv80 vertam">
+
+      <div class="formbox" id="formclick">
+
+
+
+        <div class="titleform-txt">
+
+        <h3><span style=" font-weight: 700; text-align: justify; box-shadow: inset 0 -.6em white; color: #3000ef;">* SOLAMENTE AGENDA</span> si eres
+            director o gerente comercial de una empresa que ofrezca soluciones a través
+            de servicios o productos. Que tenga más de 3 vendedores y quieras mejorar sus resultados por internet
+            notablemente.<br><br>
+
+            <span style=" font-weight: 700; text-align: justify; box-shadow: inset 0 -.6em white; color: #3000ef;">* NO AYUDAMOS</span> a multiniveles,
+            marketing de afiliados , e-commerce,comercio minorista, emprendimientos principiantes sin
+            clientes y sin equipos comerciales , abogados, publicistas tradicionales o mercadólogos de compañías
+            grandes, empresas que le vendan al gobierno o grandes multinacionales.
+          </h3>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="meddiv80 vertam">
+
+       <!-- Principio del widget integrado de Calendly -->
+      <div class="calendly-inline-widget" data-url="https://calendly.com/carlos-chavez-growth-marketer/agenda"
+        style="min-width:320px;height:700px;"></div>
+      <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
+      <!-- Final del widget integrado de Calendly -->
+
+      <br><br>
+
+    </div>
+	
+	 <div class="meddiv66 vertam">
+
+      <div class="formbox" id="formclick">
+
+
+
+        <div class="titleform-txt">
+
+          <h3><span style=" font-weight: 700; text-align: justify; box-shadow: inset 0 -.6em white; color: #3000ef;">
+		  ¿Y qué hay de nuestras garantías únicas?</span> 
+		   Te garantizamos que tendrás prospectos desde la primera semana y ventas desde el primer mes garantizado por contrato. 
+		   Además, no tenemos cláusula de permanencia ni cobramos por adelantado, lo que significa que puedes probar nuestros servicios 
+		   sin compromiso y sin riesgo
+            
+          </h3>
+        </div>
+
+      </div>
+    </div>
+ 
+
+
+
+  </div>
+
+
+  <div class="bigdiv intro">
+
+    <div class="content">
+
+      <div class="meddiv80 vertam finalicons">
+
+
+        <div class="single-process-inner2">
+          <div class="image_icon3"><a
+              href="https://www.facebook.com/business/partner-directory/search?solution_type=campaign_management&id=341949373714772&section=overview"><img
+                src="media/face.png"></a></div>
+        </div>
+        <div class="single-process-inner2">
+          <div class="image_icon3"><a href="https://www.kommo.com/es/socios/encontrar-socio/gmarketing-sas/"><img
+                src="media/sel3.webp"></a></div>
+        </div>
+
+
+        <div class="single-process-inner2">
+          <div class="image_icon3"><img src="media/9a.png"></div>
+        </div>
+
+
+        <div class="single-process-inner2">
+          <div class="image_icon3"> <img src="media/400.png" alt="aupair"></div>
+        </div>
+
+        <div class="single-process-inner2">
+          <div class="image_icon3"> <img src="media/icono3.webp" alt="GO_Campus"></div>
+        </div>
+
+        <div class="single-process-inner2">
+          <div class="image_icon3"><a href="https://partnersdirectory.withgoogle.com/partners/7290279610"><img
+                src="media/icono4.webp" alt="summer"></a></div>
+        </div>
+      </div>
+
+
+      <div class="meddiv80 vertam bigdiv ">
+        <div class="contactinfo">
+
+          <div class="titletext">
+
+            <h1>Nuestro Contacto</h1>
+
+          </div>
+
+
+          <div class="meddiv33">
+
+            <a class="buttcallb" href="mailto: comercial@gmarketing.co">
+              <div>
+                <img class="iconcontact" src="media/iconoemail.webp" alt="">
+              </div>
+
+              <div>
+                comercial@gmarketing.co
+              </div>
+            </a>
+          </div>
+
+          <div class="meddiv33">
+
+            <a class="buttcallb" href="https://maps.app.goo.gl/QKLxmTKF3CrspKj6A" target="_blank">
+              <div>
+                <img class="iconcontact" src="media/iconoplace.webp" alt="">
+              </div>
+
+              <div>
+                <img src="media/us.png" alt="Bandera Usa"
+                  style="width:28px; border-radius:0 ; margin-bottom: 0; text-align: center;"><br>
+                Gmarketing USA LLC - Apto 3310, 31 SE 5th St, Brickell on the River South Tower, Miami, FL 33131 🇺🇸
+
+            </a>
+            <br><br>
+            <a class="buttcallb" href="https://maps.app.goo.gl/BeDQqKVXncaUHnqk6" target="_blank"><img src="media/co.png"
+                alt="Bandera Colombia" style="width:24px; border-radius:0 ; margin-bottom: 0; text-align: center;"><br>
+              Gmarketing SAS -
+              Calle 26N #
+              5AN -50
+              Cali-Colombia</a>
+          </div>
+
+        </div>
+
+
+        <div class="meddiv33">
+          <a class="buttcallb clickllamar" href="tel:+573216319137">
+            <div>
+              <img class="iconcontact" src="media/iconotel.webp" alt="">
+            </div>
+
+            <div>
+              +57 321 6319137
+            </div>
+          </a>
+        </div>
+
+
+      </div>
+
+    </div>
+
+  </div>
+  </div>
+
+    <footer>
+    <div class="logo">
+      <img src="media/logo.png" alt="">
+    </div>
+    <div class="copyright">
+
+      &copy; Copyright <span id="year"></span> | Una estrategia de Gmarketing S.A.S <a
+        href="https://gmarketing.co/">www.gmarketing.co</a>
+
+    </div>
+
+  </footer>
+
+  <div class="popup-overlay" id="whatsappPopup">
+    <div class="popup-content">
+      <span class="close-btn">×</span>
+      <div id="form-view">
+        <h2>Déjanos tus datos</h2>
+        <form id="whatsappForm" novalidate>
+          <div class="popup-form-group"><input type="text" id="nombre" name="nombre" placeholder="Nombre completo" required></div>
+          <div class="popup-form-group"><input type="email" id="correo" name="correo" placeholder="Correo electrónico" required></div>
+          <div class="popup-form-group"><input type="tel" id="telefono-popup-agenda" name="telefono" placeholder="Número de teléfono" required></div>
+          <div class="popup-form-group">
+            <select id="asesores" name="asesores" required>
+              <option value="" disabled selected>Número de asesores comerciales</option>
+              <option value="de 2 a 5 asesores">de 2 a 5 asesores</option>
+              <option value="de 5 a 10 asesores">de 5 a 10 asesores</option>
+              <option value="más de 10 asesores">más de 10 asesores</option>
+            </select>
+          </div>
+          <button type="submit" id="submitBtn">Enviar y Chatear</button>
+        </form>
+      </div>
+      <div id="thank-you-view">
+        <h2>¡Gracias!</h2>
+        <p>Hemos recibido tus datos. Para continuar, haz clic en el botón de abajo para iniciar el chat en WhatsApp.</p>
+        <a href="#" id="whatsapp-redirect-link" class="agenda" target="_blank">Ir a WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="butchatwhatsapp2" id="openPopupBtn" style="cursor: pointer;">
+    <img src="media/wpp.png" alt="Abrir formulario de contacto de WhatsApp">
+  </div>
+
+  <div id="popupprivacy" class="hidepopuppolicies">
+    <div class="popupprivacywhite">
+      <div onclick="popupprivacy()" class="closepopupprivacy">X</div>
+      <h1>Política de Privacidad</h1>
+      <p>
+        Tenemos un especial cuidado en el tratamiento de los datos. Todo el personal con acceso a datos de carácter
+        personal ha recibido la formación necesaria para
+        mantener la total confidencialidad e integridad de los datos de acuerdo a la ley de protección de datos.
+      </p>
+    </div>
+  </div>
+
+  <div id="loading" class="loadingform">
+    <img src="media/loading.gif" style="margin-top: 100px;">
+  </div>
+
+  <script src="https://code.jquery.com/jquery-2.1.4.min.js"></script>
+  <script src="owl.carousel.js"></script>
+  <script src="intlTelInput.min.js"></script>
+  <script src="https://player.vimeo.com/api/player.js"></script>
+  <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
+  <script src='https://www.google.com/recaptcha/api.js'></script>
+
+  <script>
+    // Todo el código que depende de jQuery va dentro de $(document).ready()
+    $(document).ready(function() {
+      
+      // --- SCRIPTS ORIGINALES DE LA PÁGINA (CONSERVADOS) ---
+      
+      // Indicativo Teléfono (Script original del formulario de la página, si existe)
+      $('textarea[name="mensaje"]').change(function () {
+        var indica = $(".iti__selected-dial-code").text();
+        $('input[name="indicativo"]').val(indica);
+      });
+
+      // Lógica original de reCAPTCHA y loading (aplicable a otros formularios si los hubiera)
+      $("form").not('#whatsappForm').submit(function (event) { // Excluimos el formulario del popup
+        var recaptcha = $(this).find("#g-recaptcha-response").val();
+        if ($(this).find('.g-recaptcha').length && recaptcha === "" && $(this).find('.g-recaptcha').is(':visible')) { 
+          event.preventDefault();
+          alert("Por favor verificar el reCAPTCHA");
+        } else {
+          $("#loading").fadeIn();
+        }
+      });
+
+      // Píxeles de seguimiento (Clics en botones originales)
+      // El .clickchatwhatsapp original es reemplazado por la lógica del popup
+      $(".clickllamar").click(function () {
+        // gtag('event', 'clickllamar', { 'event_category': 'conversiones' }); // Descomenta si usas gtag
+        // fbq('track', 'Lead'); // Descomenta si usas fbq
+      });
+      $(".clickcompartir").click(function () {
+        // gtag('event', 'clickcompartir', { 'event_category': 'conversiones' }); // Descomenta si usas gtag
+      });
+
+      // Configuración de Carruseles Owl
+      $('#owlc1').owlCarousel({ loop: true, margin: 10, autoplay: false, autoplayTimeout: 4000, responsiveClass: true, navText: ['', ''], navClass: ['owlprev', 'owlnext'], responsive: { 0: { items: 1, nav: false }, 600: { items: 2, nav: false }, 1000: { items: 2, nav: false, loop: true, margin: 80 } } });
+      $('#owlc2').owlCarousel({ loop: true, margin: 10, autoplay: true, autoplayTimeout: 4000, responsiveClass: true, navText: ['', ''], navClass: ['owlprev', 'owlnext'], responsive: { 0: { items: 1, nav: true }, 600: { items: 1, nav: true }, 1000: { items: 2, nav: true, loop: true, margin: 20 } } });
+      $('#owlc3').owlCarousel({ loop: true, margin: 10, autoplay: true, autoplayTimeout: 7000, responsiveClass: true, navText: ['', ''], navClass: ['owlprev', 'owlnext'], responsive: { 0: { items: 2, nav: false }, 600: { items: 3, nav: false }, 1000: { items: 5, nav: false, loop: true, margin: 20 } } });
+      $('#owlc8').owlCarousel({ loop: true, margin: 10, autoplay: true, autoplayTimeout: 4000, responsiveClass: true, navText: ['', ''], navClass: ['owlprev', 'owlnext'], responsive: { 0: { items: 3, nav: true }, 600: { items: 4, nav: true }, 1000: { items: 7, nav: true, loop: true, margin: 20 } } });
+      $('#owlc9').owlCarousel({ loop: true, margin: 10, autoplay: false, autoplayTimeout: 4000, responsiveClass: true, navText: ['', ''], navClass: ['owlprev', 'owlnext'], responsive: { 0: { items: 3, nav: true, loop: false }, 600: { items: 4, nav: true, loop: false }, 1000: { items: 7, nav: true, loop: false, margin: 20 } } });
+
+      // Script del año
+      if(document.getElementById("year")) { // Verifica si el elemento existe
+        document.getElementById("year").innerHTML = new Date().getFullYear();
+      }
+
+      // --- FIN SCRIPTS ORIGINALES ---
+
+
+      // ======================================================= //
+      // ===== LÓGICA COMPLETA DEL POPUP DE WHATSAPP =========== //
+      // ======================================================= //
+
+      // INICIALIZACIÓN DEL INDICATIVO DEL POPUP
+      var inputPopup = document.querySelector("#telefono-popup-agenda"); // Usamos el ID único
+      if (inputPopup) {
+          var itiPopup = window.intlTelInput(inputPopup, {
+              initialCountry: "co",
+              separateDialCode: true,
+              utilsScript: "https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/utils.js",
+              placeholderNumberType: "MOBILE"
+          });
+          inputPopup.addEventListener('countrychange', function() { inputPopup.placeholder = itiPopup.getNumberType() === 1 ? 'Ej: 300 1234567' : 'Número de Teléfono'; });
+      }
+
+      // BANDERA DE ESTADO
+      let formWasSubmitted = false;
+
+      // ELEMENTOS DEL DOM
+      var popup = $('#whatsappPopup');
+      var openBtn = $('#openPopupBtn');
+      var closeBtn = $('.close-btn');
+      var formPopup = $('#whatsappForm');
+      var formView = $('#form-view');
+      var thankYouView = $('#thank-you-view');
+
+      // LÓGICA DE APERTURA (reemplaza a .clickchatwhatsapp)
+      openBtn.on('click', function() { 
+        popup.addClass('show-popup'); 
+        // Disparamos el evento de GTM
+        if (typeof gtag === 'function') { // Verifica si gtag existe
+          gtag('event', 'clickchatwhatsapp_popup', { 'event_category': 'conversiones' });
+        }
+        // if (typeof fbq === 'function') { // Verifica si fbq existe
+        //   fbq('track', 'Lead');
+        // }
+      });
+
+      // LÓGICA DE CIERRE
+      function closePopup() {
+        popup.removeClass('show-popup');
+        if (!formWasSubmitted) {
+          setTimeout(function() {
+            formView.show(); thankYouView.hide(); 
+            if(formPopup.length) formPopup[0].reset();
+            $('#submitBtn').prop('disabled', false).text('Enviar y Chatear');
+          }, 500);
+        }
+      }
+      closeBtn.on('click', closePopup);
+      popup.on('click', function(event) { if ($(event.target).is(popup)) { closePopup(); } });
+
+      // LÓGICA DE ENVÍO DEL FORMULARIO DEL POPUP
+      // LÓGICA DE ENVÍO DEL FORMULARIO DEL POPUP
+    formPopup.on('submit', function(event) {
+      event.preventDefault();
+      var submitButton = $('#submitBtn');
+      var originalButtonText = submitButton.text();
+      submitButton.prop('disabled', true).text('Enviando...');
+      
+      // 1. Obtener todos los UTMs almacenados por el script del <head>
+      var allUTMs = window.getAllUTMs();
+
+      // 2. Obtener datos básicos del formulario
+      var formData = { 
+        nombre: $('#nombre').val(), 
+        correo: $('#correo').val(), 
+        telefono: itiPopup.getNumber(), 
+        asesores: $('#asesores').val() 
+      };
+
+      // 3. Fusionar los UTMs con los datos del formulario
+      $.extend(formData, allUTMs);
+      
+      var whatsappMessage = "Hola mi nombre es " + formData.nombre + ", me interesa contratar sus servicios, adjunto mis datos: Mi número telefonico es " + formData.telefono + ", mi correo es " + formData.correo + " y cuento con un equipo " + formData.asesores + ".";
+      var encodedMessage = encodeURIComponent(whatsappMessage);
+      var newWhatsappUrl = 'https://api.whatsapp.com/send?phone=573169062242&text=' + encodedMessage; 
+      $('#whatsapp-redirect-link').attr('href', newWhatsappUrl);
+
+      $.ajax({
+        type: 'POST',
+        url: 'enviarwspp.php', 
+        data: formData,
+        dataType: 'json',
+        success: function(response) {
+          $("#loading").hide(); 
+          if (response && response.status === 'success') {
+            formWasSubmitted = true;
+            
+            // === INICIO: EVENTO PARA GOOGLE TAG MANAGER ===
+            window.dataLayer = window.dataLayer || [];
+            window.dataLayer.push({
+             'event': 'FormWhatsapp'
+            });
+            // === FIN: EVENTO PARA GOOGLE TAG MANAGER ===
+
+            if (typeof gtag === 'function') {
+              gtag('event', 'form_submit_whatsapp_agenda', { 'event_category': 'conversiones' });
+            }
+            
+            formView.hide();
+            thankYouView.show(); 
+          } else {
+            alert('Hubo un error al enviar tu mensaje. Por favor, intenta de nuevo.');
+            submitButton.prop('disabled', false).text(originalButtonText);
+          }
+        },
+        error: function(jqXHR, textStatus, errorThrown) {
+          $("#loading").hide(); 
+          alert('Hubo un problema de conexión. Por favor, revisa tu internet y vuelve a intentarlo.');
+          submitButton.prop('disabled', false).text(originalButtonText);
+          console.error("Error AJAX:", textStatus, errorThrown); 
+        }
+      });
+    });
+      // ======================================================= //
+    }); // Fin de $(document).ready()
+
+    // --- FUNCIONES GLOBALES (FUERA DE DOCUMENT.READY) ---
+    
+    // Smooth Scroll
+    const links = document.querySelectorAll(".subir-form a");
+    for (const link of links) {
+      link.addEventListener("click", clickHandler);
+    }
+    function clickHandler(e) {
+      e.preventDefault();
+      const href = this.getAttribute("href");
+      if(document.querySelector(href)) { // Verifica si el elemento existe
+        document.querySelector(href).scrollIntoView({
+          behavior: "smooth"
+        });
+      }
+    }
+
+    // Popup Privacidad
+    function popupprivacy() {
+      var popup = document.getElementById("popupprivacy");
+      popup.classList.toggle("showpopuppolicies");
+    }
+
+    // Popup Loading
+    function popuploading() {
+      var popup = document.getElementById("loading");
+      popup.classList.toggle("loadingshow");
+    }
+
+    // Escucha Calendly
+    window.dataLayer = window.dataLayer || [];
+    window.addEventListener('message',
+      function(e) {
+        if (e.data.event && e.data.event.indexOf('calendly') === 0) {
+          window.dataLayer.push({
+            'event': 'calendly',
+            'calendly_event': e.data.event.split('.')[1]
+          });
+        }
+      }
+    );
+
+    // Acordeones
+    var acc = document.getElementsByClassName("accordion");
+    var i;
+    for (i = 0; i < acc.length; i++) {
+      acc[i].addEventListener("click", function () {
+        this.classList.toggle("active");
+        var panel = this.nextElementSibling;
+        if (panel.style.maxHeight) {
+          panel.style.maxHeight = null;
+        } else {
+          panel.style.maxHeight = panel.scrollHeight + "px";
+        }
+      });
+    }
+  </script>
+
+</body>
+</html>
