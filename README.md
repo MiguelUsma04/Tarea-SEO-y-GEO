@@ -129,3 +129,11 @@ Después de subir un `.css`, `.js` o una imagen, borrar esas URLs de la caché:
 - `publicado/kommo10x/` ahora incluye style.css, gm-turnstile.js y fonts/ (antes solo estaba el HTML; el resto vive solo en el hosting).
 - /documentacion/: sin reCAPTCHA, Calendly ni el reproductor de Vimeo (no los usa) y sin la segunda copia de jQuery y del carrusel; las 110 imágenes de los desplegables se descargan al abrir cada uno (`data-gm-src`); el resto con `loading="lazy"`; Turnstile al tocar el formulario; WOFF2. Peso al abrir: 10,6 MB → 1,1 MB en vivo; LCP 11,9-13,8 s → 6,1 s.
 - /kommo10x/agenda/: sin reCAPTCHA, imágenes diferidas, estilos secundarios sin bloquear y WOFF2. Puntaje celular 58 → 81, LCP 9,4 s → 4,0 s. El calendario de Calendly y el video siguen cargando de entrada a propósito.
+
+### Publicar un borrador aprobado
+
+```bash
+python3 herramientas/publicar.py /kommo-crm/ /tracking-whatsapp/
+HOSTINGER_API_TOKEN=xxxx python3 herramientas/publicar.py /kommo-crm/ /tracking-whatsapp/ --subir
+```
+El script se niega a publicar páginas con recuadros amarillos (las notas internas quedarían públicas). Anota la página en `generador/aprobadas.txt`, regenera sin noindex ni franja de BORRADOR, la agrega a sitemap.xml y llms.txt y, con `--subir`, sube los archivos y avisa a IndexNow. Después: pedir la indexación en Search Console y hacer commit.
