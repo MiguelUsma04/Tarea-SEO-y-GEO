@@ -3,7 +3,9 @@ sys.path.insert(0,os.path.dirname(__file__))
 from plantilla import render,_txt
 from paginas import PAGINAS
 from paginas2 import PAGINAS2
-PAGINAS = PAGINAS + PAGINAS2
+from paginas3 import PAGINAS3
+from paginas4 import PAGINAS4
+PAGINAS = PAGINAS + PAGINAS2 + PAGINAS3 + PAGINAS4
 OUT=os.path.join(os.path.dirname(__file__),'..','publicado')
 _ap = os.path.join(os.path.dirname(__file__), "aprobadas.txt")
 APROBADAS = {l.strip() for l in open(_ap) if l.strip() and not l.startswith("#")} if os.path.exists(_ap) else set()

@@ -33,8 +33,10 @@ HOY = datetime.date.today().isoformat()
 sys.path.insert(0, GEN)
 from paginas import PAGINAS  # noqa: E402
 from paginas2 import PAGINAS2  # noqa: E402
+from paginas3 import PAGINAS3  # noqa: E402
+from paginas4 import PAGINAS4  # noqa: E402
 
-TODAS = {p["slug"]: p for p in PAGINAS + PAGINAS2}
+TODAS = {p["slug"]: p for p in PAGINAS + PAGINAS2 + PAGINAS3 + PAGINAS4}
 
 
 def pendientes(p):

@@ -142,3 +142,6 @@ El script se niega a publicar páginas con recuadros amarillos (las notas intern
 - Páginas antiguas (2-dic): /agenda/, /crm_para_whatsapp/ y las 3 guías sin reCAPTCHA (no lo usaban), con imágenes diferidas, estilos secundarios sin bloquear y WOFF2. Peso al abrir: guías 0,9-1,4 MB → 0,3-0,8 MB; /agenda/ 5,6 → 4,8 MB (el resto es el calendario de Calendly, que es el propósito de la página). Capturas idénticas.
 - Imágenes que «faltan» en /agenda/ (correo, insta, in, soporte, ubi) y en las guías (images/iconotel.png): están dentro de bloques HTML comentados; no se ven ni se piden.
 - /calculadora/ (93) y /costos_api/ (75, frenada solo por GTM) se dejaron igual.
+- Borradores nuevos (2-dic): `generador/paginas3.py` (/casos/ y 6 casos con lo publicado en el home y su video, que carga al tocarlo) y `generador/paginas4.py` (turismo, educación, inmobiliarias, concesionarios). En total 31 borradores; tarea de revisión de Carlos actualizada.
+- Pie de página: solo enlaza páginas publicadas. Al publicar con `herramientas/publicar.py`, la página aprobada se agrega sola a la columna «Guías» del pie del home y de las páginas generadas (el script no sube el home si en vivo tiene cambios que no están en el repo).
+- Línea base para comparar en enero: `reportes/linea-base-2026-12-02.md`.
