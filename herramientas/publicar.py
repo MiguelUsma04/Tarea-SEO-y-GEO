@@ -79,6 +79,35 @@ def agregar_llms(p):
     open(fp, "w").write(s)
 
 
+def actualizar_home(aprobadas):
+    """Columna «Guías» del pie del home con las páginas aprobadas (entre marcadores)."""
+    fp = os.path.join(PUB, "index.html")
+    s = open(fp).read()
+    ini, fin = "<!-- GUIAS-HOME:INICIO", "<!-- GUIAS-HOME:FIN -->"
+    if ini not in s:
+        print("  aviso: el home no tiene los marcadores GUIAS-HOME; no se agregaron enlaces")
+        return False
+    a = s.index(ini); a = s.index("-->", a) + 3
+    b = s.index(fin)
+    enlaces = "".join(f'\n                    <a href="{DOMINIO}{x}" class="hover-button">{TODAS[x]["crumb"]}</a>'
+                      for x in sorted(aprobadas) if x in TODAS)
+    bloque = (f'\n                <div class="footer-column">{enlaces}\n                </div>\n                ' if enlaces else "\n                ")
+    s = s[:a] + bloque + s[b:]
+    open(fp, "w").write(s)
+    return True
+
+
+def home_igual_en_vivo():
+    """True si el home en vivo es igual al del repo salvo las líneas que reescribe Cloudflare."""
+    import difflib
+    req = urllib.request.Request(DOMINIO + "/?nc=" + HOY, headers={"User-Agent": "Mozilla/5.0"})
+    vivo = urllib.request.urlopen(req, timeout=30).read().decode("utf8", "ignore")
+    limpio = lambda t: [l for l in t.splitlines() if not re.search(r"cdn-cgi|cfemail|email-protection", l)]
+    base = subprocess.run(["git", "show", "HEAD:publicado/index.html"], capture_output=True, text=True, cwd=RAIZ).stdout
+    dif = [l for l in difflib.unified_diff(limpio(base), limpio(vivo), lineterm="", n=0) if l[:1] in "+-" and l[:3] not in ("+++", "---")]
+    return len(dif) <= 3
+
+
 def subir(ruta_local, ruta_remota):
     r = subprocess.run(["bash", os.path.join(RAIZ, "subir.sh"), "crmformeta.com", ruta_local, ruta_remota],
                        capture_output=True, text=True, cwd=RAIZ)
@@ -119,6 +148,9 @@ def main(args):
         for s in sorted(set(aprobadas + slugs)):
             f.write(s + "\n")
     subprocess.run([sys.executable, os.path.join(GEN, "build.py")], check=True, cwd=GEN, stdout=subprocess.DEVNULL)
+    subprocess.run([sys.executable, os.path.join(GEN, "paginas_legales.py")], check=True, cwd=GEN, stdout=subprocess.DEVNULL)
+    todas_aprobadas = sorted(set(aprobadas + slugs))
+    home_ok = actualizar_home(todas_aprobadas)
 
     for slug in slugs:
         html = open(os.path.join(PUB, slug.strip("/"), "index.html")).read()
@@ -135,9 +167,16 @@ def main(args):
         print("Falta HOSTINGER_API_TOKEN; no se subió nada.")
         return 1
     ok = True
-    for slug in slugs:
+    # El pie de página cambia en todas las páginas publicadas: se suben todas, más las legales.
+    for slug in todas_aprobadas + ["/privacidad/", "/garantia/"]:
         ruta = slug.strip("/") + "/index.html"
         ok &= subir(os.path.join("publicado", ruta), ruta)
+    if home_ok:
+        if home_igual_en_vivo():
+            ok &= subir("publicado/index.html", "index.html")
+        else:
+            print("  El home en vivo tiene cambios que no están en el repo: NO se subió. Traerlos al repo y repetir.")
+            ok = False
     ok &= subir("publicado/sitemap.xml", "sitemap.xml")
     ok &= subir("publicado/llms.txt", "llms.txt")
     if ok:
