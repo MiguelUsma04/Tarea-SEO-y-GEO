@@ -39,7 +39,7 @@ Antes (25-nov): el sitio decía 150, 200, 250, 260, 400 y 500 empresas, y «desd
 
 | Página | Resultado |
 |---|---|
-| / | 3 elementos válidos: Empresas locales, Organización (con advertencias no críticas) y Vídeos |
+| / | 3 elementos válidos: Empresas locales, Organización y Vídeos. Advertencias opcionales: «image» (agregado el 2-dic) y «postalCode» (código postal de Cali pedido a Carlos) |
 | /kommo10x/ | 1 elemento válido: Vídeos |
 | /documentacion/ | Marcado FAQPage con 80 preguntas, válido. Google dejó de mostrar el resultado de preguntas frecuentes en mayo de 2026, así que la prueba no lo cuenta |
 | /kommo10x/agenda/ | La herramienta no pudo leerla en ese intento; Cloudflare registra la lectura de Google con código 200 a la misma hora. Repetir la prueba |
@@ -58,11 +58,42 @@ Antes (25-nov): el sitio decía 150, 200, 250, 260, 400 y 500 empresas, y «desd
 - Sitemap con 13 URLs (lastmod 1-dic) enviado a Search Console y Bing; aviso a IndexNow el 1-dic (respuesta 200).
 - Indexación pedida en Search Console el 2-dic: /, /documentacion/, /kommo10x/, /kommo10x/agenda/. Las cuatro aparecen como «La URL está en Google».
 
-## 6. Pendiente para completar la línea base
+## 6. Search Console (25 al 30 de noviembre de 2026)
+
+La propiedad se verificó el 25-nov, así que hay 6 días de datos. Archivo: `reportes/datos/search-console-2026-11-25_al_30.xlsx`.
+
+| Total | Valor |
+|---|---|
+| Clics | 3 |
+| Impresiones | 526 |
+| Posición media | 16 aprox. |
+| Dispositivos | computador 384 impresiones (3 clics), celular 140 (0 clics) |
+| Países con más impresiones | Colombia 226 (posición 8,2), España 64, México 55 (2 clics), Argentina 36, Estados Unidos 30 |
+
+| Búsqueda | Impresiones | Clics | Posición |
+|---|---|---|---|
+| kommo crm | 169 | 0 | 6,0 |
+| crm whatsapp | 91 | 0 | 31,3 |
+| crm para whatsapp | 30 | 0 | 30,3 |
+| como crm | 25 | 0 | 7,2 |
+| crm kommo | 18 | 0 | 6,4 |
+| crm para redes sociales | 17 | 0 | 27,5 |
+| que es un crm para whatsapp | 2 | 2 | 48,5 |
+
+| Página | Impresiones | Clics | Posición |
+|---|---|---|---|
+| / | 302 | 0 | 10,3 |
+| /crm_para_whatsapp/ | 160 | 2 | 29,9 |
+| /documentacion/ | 31 | 0 | 11,3 |
+| /costos_api/ | 15 | 0 | 13,7 |
+| /kommo10x/ | 3 | 1 | 4,3 |
+
+Lectura: el home aparece en la posición 6 para «kommo crm» y nadie le da clic. El título y la descripción nuevos del home están propuestos en la tarea de Carlos «Aprobar el texto que sale en Google para 8 páginas». «crm whatsapp» y «crm para whatsapp» están en la posición 30: las cubren los borradores /blog/mejor-crm-whatsapp/ y /whatsapp-multiagente/.
+
+## 7. Pendiente para completar la línea base
 
 | Dato | Quién | Estado |
 |---|---|---|
-| Clics, impresiones y posición media de los últimos 3 meses (Search Console → Rendimiento → Exportar) | Miguel | Pendiente |
 | Visitas del canal «IA» en GA4 (G-R05L91RDJD) en noviembre | Miguel | Pendiente |
 | Las 12 preguntas en ChatGPT, Gemini, Perplexity y Google modo IA (columna F de la hoja «Búsquedas en IA (GEO)») | Carlos | Pendiente, vence el 4-dic. Debe hacerse antes de publicar los borradores |
 | Reseñas en Google Business de Cali y Miami (cantidad y nota) | Carlos | Pendiente |
