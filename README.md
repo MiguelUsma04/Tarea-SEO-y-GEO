@@ -137,3 +137,5 @@ python3 herramientas/publicar.py /kommo-crm/ /tracking-whatsapp/
 HOSTINGER_API_TOKEN=xxxx python3 herramientas/publicar.py /kommo-crm/ /tracking-whatsapp/ --subir
 ```
 El script se niega a publicar páginas con recuadros amarillos (las notas internas quedarían públicas). Anota la página en `generador/aprobadas.txt`, regenera sin noindex ni franja de BORRADOR, la agrega a sitemap.xml y llms.txt y, con `--subir`, sube los archivos y avisa a IndexNow. Después: pedir la indexación en Search Console y hacer commit.
+- gmarketing.co/capacitacion_marketing_digital/: dirección de Cali corregida y «más de 265 casos de éxito» (decía 150). Revisión de cifras en los 3 sitios (28 páginas): sin contradicciones con la ficha.
+- /kommo10x/agenda/: subido `media/wpp_white.png` (faltaba; el botón «Ir a WhatsApp» salía sin ícono). Es el mismo ícono blanco de `media/wpp.png`.
