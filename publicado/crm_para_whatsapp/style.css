@@ -9,7 +9,7 @@
 
 @font-face {
     font-family: 'monse'; 
-    src: url('fonts/Montserrat-Regular.ttf'); 
+    src: url('fonts/Montserrat-Regular.woff2') format('woff2'), url('fonts/Montserrat-Regular.ttf') format('truetype'); font-display: swap; 
 }
 
 body {

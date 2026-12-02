@@ -27,7 +27,7 @@
   <link rel="icon" href="media/favicon.ico">
 
   <!-- INDICATIVO TEL -->
-  <link rel="stylesheet" href="intlTelInput.css">
+  <link rel="stylesheet" href="intlTelInput.css" media="print" onload="this.media='all'">
   <script src="intlTelInput.min.js"></script>
 
   <!-- WEB FONTS  -->
@@ -36,11 +36,11 @@
   <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap" rel="stylesheet">
 
   <!-- THEME STYLE CSS -->
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=20261202">
   <!-- JQUEY CSS -->
   <script src="https://code.jquery.com/jquery-2.1.4.min.js"></script>
   <!-- OWL CAROUSEL CSS -->
-  <link rel="stylesheet" type="text/css" href="owl.carousel.min.css">
+  <link rel="stylesheet" type="text/css" href="owl.carousel.min.css" media="print" onload="this.media='all'">
   <!-- OWL CAROUSEL JS -->
   <script src="owl.carousel.js"></script>
 
@@ -70,7 +70,7 @@
         <a class="buttcall2" href="tel:+573216319137">
           <img src="media/iconotel.png" alt="Contáctanos para implementar kommo crm" title="Contáctanos para implementar kommo crm" > 321 631 9137</a>
         <!-- <a class="buttcall" href="tel:+6026515114">
-          <img src="images/iconotel.png" alt=""> 651 5114 </a> -->
+          <img loading="lazy" decoding="async" src="images/iconotel.png" alt=""> 651 5114 </a> -->
         <br>
         <a onclick="gtag('event', 'clickmapa', {'event_category': 'conversiones'});"
           href="https://goo.gl/maps/eNdWUF1VtwPamXx56" target="_blank">
@@ -331,7 +331,6 @@
 
 <!-- INICIO - RE-CAPTCHA -->
 
-<script src='https://www.google.com/recaptcha/api.js'></script>
 
 <script>
   $("form").submit(function (event) {

@@ -139,3 +139,6 @@ HOSTINGER_API_TOKEN=xxxx python3 herramientas/publicar.py /kommo-crm/ /tracking-
 El script se niega a publicar páginas con recuadros amarillos (las notas internas quedarían públicas). Anota la página en `generador/aprobadas.txt`, regenera sin noindex ni franja de BORRADOR, la agrega a sitemap.xml y llms.txt y, con `--subir`, sube los archivos y avisa a IndexNow. Después: pedir la indexación en Search Console y hacer commit.
 - gmarketing.co/capacitacion_marketing_digital/: dirección de Cali corregida y «más de 265 casos de éxito» (decía 150). Revisión de cifras en los 3 sitios (28 páginas): sin contradicciones con la ficha.
 - /kommo10x/agenda/: subido `media/wpp_white.png` (faltaba; el botón «Ir a WhatsApp» salía sin ícono). Es el mismo ícono blanco de `media/wpp.png`.
+- Páginas antiguas (2-dic): /agenda/, /crm_para_whatsapp/ y las 3 guías sin reCAPTCHA (no lo usaban), con imágenes diferidas, estilos secundarios sin bloquear y WOFF2. Peso al abrir: guías 0,9-1,4 MB → 0,3-0,8 MB; /agenda/ 5,6 → 4,8 MB (el resto es el calendario de Calendly, que es el propósito de la página). Capturas idénticas.
+- Imágenes que «faltan» en /agenda/ (correo, insta, in, soporte, ubi) y en las guías (images/iconotel.png): están dentro de bloques HTML comentados; no se ven ni se piden.
+- /calculadora/ (93) y /costos_api/ (75, frenada solo por GTM) se dejaron igual.
