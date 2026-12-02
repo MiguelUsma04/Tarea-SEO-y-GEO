@@ -28,25 +28,28 @@
     <link rel="apple-touch-icon" href="media/favicon.ico">
     <link rel="icon" href="media/favicon.ico">
 
-    <link rel="stylesheet" href="intlTelInput.css">
+    <link rel="stylesheet" href="intlTelInput.css" media="print" onload="this.media='all'">
     <script src="intlTelInput.min.js"></script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=20261202">
     
     <script src="https://code.jquery.com/jquery-2.1.4.min.js"></script>
     
-    <link rel="stylesheet" type="text/css" href="owl.carousel.min.css">
+    <link rel="stylesheet" type="text/css" href="owl.carousel.min.css" media="print" onload="this.media='all'">
     <script src="owl.carousel.js"></script>
 
-    <script src='https://www.google.com/recaptcha/api.js'></script>
-    <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
-    <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
+    <!-- 2-dic-2026: reCAPTCHA quitado; ningún formulario lo usa (la verificación es Turnstile). -->
+    <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet" media="print" onload="this.media='all'">
+    <script>
+    /* 2-dic-2026: Calendly se carga al primer clic en «Agendar». */
+    window.gmCalendlyPopup=function(o){function go(){Calendly.initPopupWidget(o)}if(window.Calendly){go();return false}var s=document.getElementById("gm-calendly-js");if(!s){s=document.createElement("script");s.id="gm-calendly-js";s.src="https://assets.calendly.com/assets/external/widget.js";s.async=true;document.head.appendChild(s)}s.addEventListener("load",go);return false};
+    </script>
 
-    <script src="gm-turnstile.js?v=20261111b" defer></script>
+    <script src="gm-turnstile.js?v=20261202" defer></script>
 </head>
 
 <body>
@@ -118,7 +121,7 @@
                 <div class="buttons-wrapper">
                     <a href="agenda" class="btn-primary">Revisar mi sistema comercial</a>
                     
-                    <a href="javascript:void(0);" class="btn-secondary" onclick="Calendly.initPopupWidget({url: 'https://calendly.com/kommo10x/kommo10x'});return false;">¡Agenda Ahora!</a>
+                    <a href="javascript:void(0);" class="btn-secondary" onclick="gmCalendlyPopup({url: 'https://calendly.com/kommo10x/kommo10x'});return false;">¡Agenda Ahora!</a>
                 </div>
 
                 <div class="trust-badge">
@@ -187,7 +190,7 @@
             <div class="cards-grid">
                 <article class="method-card">
                     <div class="card-header">
-                        <img src="media/icon1.jpg" alt="Icono Conceptualización">
+                        <img loading="lazy" decoding="async" src="media/icon1.jpg" alt="Icono Conceptualización">
                         <h4>1. Conceptualización y conciencia comercial:</h4>
                         </div>
                         <p>Diagnosticamos tu proceso B2C actual, definimos etapas del embudo, motivos de pérdida y métricas clave. Alineamos cómo debe trabajar el equipo y qué necesita ver la dirección.</p>
@@ -195,7 +198,7 @@
 
                 <article class="method-card">
                     <div class="card-header">
-                        <img src="media/icon2.jpg" alt="Icono Operatividad">
+                        <img loading="lazy" decoding="async" src="media/icon2.jpg" alt="Icono Operatividad">
                         <h4>2. Operatividad e implementación:</h4>
                         </div>
                         <p>Configuramos pipelines, permisos y dashboards. Integramos formularios y landings para centralizar leads. Estandarizamos la forma de registrar y cerrar oportunidades.</p>
@@ -203,7 +206,7 @@
 
                 <article class="method-card">
                     <div class="card-header">
-                        <img src="media/icon3.jpg" alt="Icono Automatización">
+                        <img loading="lazy" decoding="async" src="media/icon3.jpg" alt="Icono Automatización">
                         <h4>3. Automatización y escalabilidad con IA:</h4>
                         </div>
                         <p>Diseñamos 3 agentes de IA conectados a KommoCRM + WhatsApp vía n8n. Automatizamos respuesta inmediata, seguimiento y reactivación de leads fríos.</p>
@@ -218,25 +221,25 @@
             
             <div class="deliverables-grid">
                 <div class="deliverable-card">
-                    <div class="icon-wrapper"><img src="media/entre1.png" alt="Sistema"></div>
+                    <div class="icon-wrapper"><img loading="lazy" decoding="async" src="media/entre1.png" alt="Sistema"></div>
                     <p style="font-weight: bold; color: var(--color-accent-green); margin-bottom: 5px;">1. Sistema Comercial Armado</p>
                     <p style="font-size: 0.85rem;">Diagrama de flujo, Pipelines configurados y Dashboards para dirección comercial.</p>
                 </div>
 
                 <div class="deliverable-card">
-                    <div class="icon-wrapper"><img src="media/entre9.png" alt="IA"></div>
+                    <div class="icon-wrapper"><img loading="lazy" decoding="async" src="media/entre9.png" alt="IA"></div>
                     <p style="font-weight: bold; color: var(--color-accent-green); margin-bottom: 5px;">2. Automatizaciones e IA</p>
                     <p style="font-size: 0.85rem;">3 agentes de IA (Respuesta, Seguimiento, Reactivación) y flujos avanzados en n8n.</p>
                 </div>
 
                 <div class="deliverable-card">
-                    <div class="icon-wrapper"><img src="media/entre2.png" alt="Docs"></div>
+                    <div class="icon-wrapper"><img loading="lazy" decoding="async" src="media/entre2.png" alt="Docs"></div>
                     <p style="font-weight: bold; color: var(--color-accent-green); margin-bottom: 5px;">3. Documentación y SOP</p>
                     <p style="font-size: 0.85rem;">Manuales de uso, guías de chat/objeciones y videos tutoriales para el equipo.</p>
                 </div>
 
                 <div class="deliverable-card">
-                    <div class="icon-wrapper"><img src="media/entre11.png" alt="Soporte"></div>
+                    <div class="icon-wrapper"><img loading="lazy" decoding="async" src="media/entre11.png" alt="Soporte"></div>
                     <p style="font-weight: bold; color: var(--color-accent-green); margin-bottom: 5px;">4. Acompañamiento</p>
                     <p style="font-size: 0.85rem;">Reuniones semanales de seguimiento y soporte 1:1 durante la puesta en marcha.</p>
                 </div>
@@ -313,7 +316,7 @@
                 </div>
                 
                 <div style="text-align: center; position: relative; z-index: 2;">
-                    <a href="javascript:void(0);" class="btn-neon-solid" onclick="Calendly.initPopupWidget({url: 'https://calendly.com/kommo10x/kommo10x'});return false;" style="padding: 16px 40px; font-size: 1.1rem;">Consultar mi plan ideal</a>
+                    <a href="javascript:void(0);" class="btn-neon-solid" onclick="gmCalendlyPopup({url: 'https://calendly.com/kommo10x/kommo10x'});return false;" style="padding: 16px 40px; font-size: 1.1rem;">Consultar mi plan ideal</a>
                 </div>
             </div>
         </div>
@@ -353,7 +356,7 @@
                         <p class="plan-note">*Compra mínima de 6 meses.</p>
                     </div>
                     <div class="plan-footer">
-                        <a href="https://calendly.com/kommo10x/kommo10x" class="btn-neon-solid" onclick="Calendly.initPopupWidget({url: 'https://calendly.com/kommo10x/kommo10x'});return false;">MÁS INFO</a>
+                        <a href="https://calendly.com/kommo10x/kommo10x" class="btn-neon-solid" onclick="gmCalendlyPopup({url: 'https://calendly.com/kommo10x/kommo10x'});return false;">MÁS INFO</a>
                     </div>
                 </div>
 
@@ -380,7 +383,7 @@
                         <p class="plan-note">*Compra mínima de 6 meses.</p>
                     </div>
                     <div class="plan-footer">
-                        <a href="https://calendly.com/kommo10x/kommo10x" class="btn-neon-solid" onclick="Calendly.initPopupWidget({url: 'https://calendly.com/kommo10x/kommo10x'});return false;">MÁS INFO</a>
+                        <a href="https://calendly.com/kommo10x/kommo10x" class="btn-neon-solid" onclick="gmCalendlyPopup({url: 'https://calendly.com/kommo10x/kommo10x'});return false;">MÁS INFO</a>
                     </div>
                 </div>
 
@@ -406,7 +409,7 @@
                         <p class="plan-note">*Compra mínima de 6 meses.</p>
                     </div>
                     <div class="plan-footer">
-                        <a href="https://calendly.com/kommo10x/kommo10x" class="btn-neon-solid" onclick="Calendly.initPopupWidget({url: 'https://calendly.com/kommo10x/kommo10x'});return false;">MÁS INFO</a>
+                        <a href="https://calendly.com/kommo10x/kommo10x" class="btn-neon-solid" onclick="gmCalendlyPopup({url: 'https://calendly.com/kommo10x/kommo10x'});return false;">MÁS INFO</a>
                     </div>
                 </div>
 
@@ -430,7 +433,7 @@
                         <p class="plan-note">*Contacta para cotización.</p>
                     </div>
                     <div class="plan-footer">
-                        <a href="https://calendly.com/kommo10x/kommo10x" class="btn-neon-solid" onclick="Calendly.initPopupWidget({url: 'https://calendly.com/kommo10x/kommo10x'});return false;">MÁS INFO</a>
+                        <a href="https://calendly.com/kommo10x/kommo10x" class="btn-neon-solid" onclick="gmCalendlyPopup({url: 'https://calendly.com/kommo10x/kommo10x'});return false;">MÁS INFO</a>
                     </div>
                 </div>
 
@@ -567,7 +570,7 @@
                 <div class="timeline-item">
                     <div class="timeline-dot">1</div>
                     <div class="timeline-content">
-                        <div class="timeline-icon"><img src="media/road1.png" alt="Paso 1"></div>
+                        <div class="timeline-icon"><img loading="lazy" decoding="async" src="media/road1.png" alt="Paso 1"></div>
                         <h3>Introducción a Kommo CRM</h3>
                     </div>
                 </div>
@@ -575,7 +578,7 @@
                 <div class="timeline-item">
                     <div class="timeline-dot">2</div>
                     <div class="timeline-content">
-                        <div class="timeline-icon"><img src="media/road2.png" alt="Paso 2"></div>
+                        <div class="timeline-icon"><img loading="lazy" decoding="async" src="media/road2.png" alt="Paso 2"></div>
                         <h3>Brief, Expectativas y Alcance</h3>
                     </div>
                 </div>
@@ -583,7 +586,7 @@
                 <div class="timeline-item">
                     <div class="timeline-dot">3</div>
                     <div class="timeline-content">
-                        <div class="timeline-icon"><img src="media/road3.png" alt="Paso 3"></div>
+                        <div class="timeline-icon"><img loading="lazy" decoding="async" src="media/road3.png" alt="Paso 3"></div>
                         <h3>Capacitación y Técnicas de venta por chat</h3>
                     </div>
                 </div>
@@ -591,7 +594,7 @@
                 <div class="timeline-item">
                     <div class="timeline-dot">4</div>
                     <div class="timeline-content">
-                        <div class="timeline-icon"><img src="media/road4.png" alt="Paso 4"></div>
+                        <div class="timeline-icon"><img loading="lazy" decoding="async" src="media/road4.png" alt="Paso 4"></div>
                         <h3>Diseño Embudos y Fases</h3>
                     </div>
                 </div>
@@ -599,7 +602,7 @@
                 <div class="timeline-item">
                     <div class="timeline-dot">5</div>
                     <div class="timeline-content">
-                        <div class="timeline-icon"><img src="media/road5.png" alt="Paso 5"></div>
+                        <div class="timeline-icon"><img loading="lazy" decoding="async" src="media/road5.png" alt="Paso 5"></div>
                         <h3>Experiencia de Chat Entrante</h3>
                     </div>
                 </div>
@@ -607,7 +610,7 @@
                 <div class="timeline-item">
                     <div class="timeline-dot">6</div>
                     <div class="timeline-content">
-                        <div class="timeline-icon"><img src="media/road6.png" alt="Paso 6"></div>
+                        <div class="timeline-icon"><img loading="lazy" decoding="async" src="media/road6.png" alt="Paso 6"></div>
                         <h3>Experiencia de Seguimientos</h3>
                     </div>
                 </div>
@@ -615,7 +618,7 @@
                 <div class="timeline-item">
                     <div class="timeline-dot">7</div>
                     <div class="timeline-content">
-                        <div class="timeline-icon"><img src="media/road7.png" alt="Paso 7"></div>
+                        <div class="timeline-icon"><img loading="lazy" decoding="async" src="media/road7.png" alt="Paso 7"></div>
                         <h3>Automatizaciones</h3>
                     </div>
                 </div>
@@ -623,7 +626,7 @@
                 <div class="timeline-item">
                     <div class="timeline-dot">8</div>
                     <div class="timeline-content">
-                        <div class="timeline-icon"><img src="media/road8.png" alt="Paso 8"></div>
+                        <div class="timeline-icon"><img loading="lazy" decoding="async" src="media/road8.png" alt="Paso 8"></div>
                         <h3>Auditoria y Entrega</h3>
                     </div>
                 </div>
@@ -637,10 +640,10 @@
             <p style="text-align: center; max-width: 800px; margin: 0 auto 30px;">Hemos implementado sistemas comerciales con KommoCRM para más de 265 empresas.</p>
               <div class="owl-carousel owl-theme" id="owlc1">
 
-                    <div class="item video-card vimeo-card-wrapper" data-vimeo-id="1163762364">
+                    <div class="item video-card vimeo-card-wrapper" data-gm-video-id="1163762364">
                         
                         <div class="poster-layer">
-                            <img src="media/Pinkrose.webp" alt="Video Poster" class="video-poster">
+                            <img loading="lazy" decoding="async" src="media/Pinkrose.webp" alt="Video Poster" class="video-poster">
                             <button class="big-play-button" aria-label="Reproducir Video">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
                             </button>
@@ -669,10 +672,10 @@
                         <div class="video-caption">PINK ROSE</div>
                     </div>
 
-                    <div class="item video-card vimeo-card-wrapper" data-vimeo-id="1163761711">
+                    <div class="item video-card vimeo-card-wrapper" data-gm-video-id="1163761711">
                         
                         <div class="poster-layer">
-                            <img src="media/zahir.webp" alt="Video Poster" class="video-poster">
+                            <img loading="lazy" decoding="async" src="media/zahir.webp" alt="Video Poster" class="video-poster">
                             <button class="big-play-button" aria-label="Reproducir Video">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
                             </button>
@@ -701,10 +704,10 @@
                         <div class="video-caption">TRYP BY WINDHAM ZAHIR</div>
                     </div>
 
-                    <div class="item video-card vimeo-card-wrapper" data-vimeo-id="1163761528">
+                    <div class="item video-card vimeo-card-wrapper" data-gm-video-id="1163761528">
                         
                         <div class="poster-layer">
-                            <img src="media/move.webp" alt="Video Poster" class="video-poster">
+                            <img loading="lazy" decoding="async" src="media/move.webp" alt="Video Poster" class="video-poster">
                             <button class="big-play-button" aria-label="Reproducir Video">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
                             </button>
@@ -733,10 +736,10 @@
                         <div class="video-caption">MOVE TRAINING</div>
                     </div>
 
-                    <div class="item video-card vimeo-card-wrapper" data-vimeo-id="1163762229">
+                    <div class="item video-card vimeo-card-wrapper" data-gm-video-id="1163762229">
                         
                         <div class="poster-layer">
-                            <img src="media/Transmundo.webp" alt="Video Poster" class="video-poster">
+                            <img loading="lazy" decoding="async" src="media/Transmundo.webp" alt="Video Poster" class="video-poster">
                             <button class="big-play-button" aria-label="Reproducir Video">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
                             </button>
@@ -765,10 +768,10 @@
                         <div class="video-caption">INVERSIONES TRANSMUNDO</div>
                     </div>
 
-                    <div class="item video-card vimeo-card-wrapper" data-vimeo-id="1163762019">
+                    <div class="item video-card vimeo-card-wrapper" data-gm-video-id="1163762019">
                         
                         <div class="poster-layer">
-                            <img src="media/impacto.webp" alt="Video Poster" class="video-poster">
+                            <img loading="lazy" decoding="async" src="media/impacto.webp" alt="Video Poster" class="video-poster">
                             <button class="big-play-button" aria-label="Reproducir Video">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
                             </button>
@@ -797,10 +800,10 @@
                         <div class="video-caption">IMPACTO SOLAR</div>
                     </div>
 
-                    <div class="item video-card vimeo-card-wrapper" data-vimeo-id="1163762123">
+                    <div class="item video-card vimeo-card-wrapper" data-gm-video-id="1163762123">
                         
                         <div class="poster-layer">
-                            <img src="media/pgd.webp" alt="Video Poster" class="video-poster">
+                            <img loading="lazy" decoding="async" src="media/pgd.webp" alt="Video Poster" class="video-poster">
                             <button class="big-play-button" aria-label="Reproducir Video">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
                             </button>
@@ -842,7 +845,7 @@
                 <div class="item">
                     <div class="team-card-exotic">
                         <div class="team-image">
-                            <img src="media/1.webp" alt="Carlos Chávez">
+                            <img loading="lazy" decoding="async" src="media/1.webp" alt="Carlos Chávez">
                         </div>
                         <div class="team-overlay">
                             <h3>Carlos Chávez</h3>
@@ -854,7 +857,7 @@
                 <div class="item">
                     <div class="team-card-exotic">
                         <div class="team-image">
-                            <img src="media/6.webp" alt="Tatiana Muñoz">
+                            <img loading="lazy" decoding="async" src="media/6.webp" alt="Tatiana Muñoz">
                         </div>
                         <div class="team-overlay">
                             <h3>Tatiana Muñoz</h3>
@@ -866,7 +869,7 @@
                 <div class="item">
                     <div class="team-card-exotic">
                         <div class="team-image">
-                            <img src="media/5.webp" alt="Luisa Marmolejo">
+                            <img loading="lazy" decoding="async" src="media/5.webp" alt="Luisa Marmolejo">
                         </div>
                         <div class="team-overlay">
                             <h3>Luisa Marmolejo</h3>
@@ -878,7 +881,7 @@
                 <div class="item">
                     <div class="team-card-exotic">
                         <div class="team-image">
-                            <img src="media/4.webp" alt="Karen Delgado">
+                            <img loading="lazy" decoding="async" src="media/4.webp" alt="Karen Delgado">
                         </div>
                         <div class="team-overlay">
                             <h3>Karen Delgado</h3>
@@ -890,7 +893,7 @@
                 <div class="item">
                     <div class="team-card-exotic">
                         <div class="team-image">
-                            <img src="media/7.webp" alt="Miguel Usma">
+                            <img loading="lazy" decoding="async" src="media/7.webp" alt="Miguel Usma">
                         </div>
                         <div class="team-overlay">
                             <h3>Miguel Usma</h3>
@@ -902,7 +905,7 @@
                 <div class="item">
                     <div class="team-card-exotic">
                         <div class="team-image">
-                            <img src="media/8.webp" alt="Miguel Usma">
+                            <img loading="lazy" decoding="async" src="media/8.webp" alt="Miguel Usma">
                         </div>
                         <div class="team-overlay">
                             <h3>Juan Acosta</h3>
@@ -923,37 +926,37 @@
                 
                 <div class="partner-card">
                     <a href="https://www.facebook.com/business/partner-directory/search?solution_type=campaign_management&id=341949373714772&section=overview" target="_blank" aria-label="Facebook Partner">
-                        <img src="media/face.png" alt="Facebook Business Partner">
+                        <img loading="lazy" decoding="async" src="media/face.png" alt="Facebook Business Partner">
                     </a>
                 </div>
 
                 <div class="partner-card">
                     <a href="https://www.kommo.com/es/socios/encontrar-socio/gmarketing-s-a-s-gmarketing-usa-llc/" target="_blank" aria-label="Kommo Partner">
-                        <img src="media/sel3.webp" alt="Kommo Partner">
+                        <img loading="lazy" decoding="async" src="media/sel3.webp" alt="Kommo Partner">
                     </a>
                 </div>
 
                 <div class="partner-card">
                     <div class="logo-wrapper">
-                        <img src="media/9a.png" alt="Aliado Estratégico">
+                        <img loading="lazy" decoding="async" src="media/9a.png" alt="Aliado Estratégico">
                     </div>
                 </div>
 
                 <div class="partner-card">
                     <div class="logo-wrapper">
-                        <img src="media/400.png" alt="AuPair">
+                        <img loading="lazy" decoding="async" src="media/400.png" alt="AuPair">
                     </div>
                 </div>
 
                 <div class="partner-card">
                     <div class="logo-wrapper">
-                        <img src="media/icono3.webp" alt="GO Campus">
+                        <img loading="lazy" decoding="async" src="media/icono3.webp" alt="GO Campus">
                     </div>
                 </div>
 
                 <div class="partner-card">
                     <a href="https://partnersdirectory.withgoogle.com/partners/7290279610" target="_blank" aria-label="Google Partner">
-                        <img src="media/icono4.webp" alt="Google Partner">
+                        <img loading="lazy" decoding="async" src="media/icono4.webp" alt="Google Partner">
                     </a>
                 </div>
 
@@ -970,25 +973,25 @@
             
             <div class="contact-grid">
                 <a class="contact-card" href="mailto: comercial@gmarketing.co">
-                    <div class="contact-icon"><img src="media/iconoemail.webp" alt=""></div>
+                    <div class="contact-icon"><img loading="lazy" decoding="async" src="media/iconoemail.webp" alt=""></div>
                     <div class="contact-text">comercial@gmarketing.co</div>
                 </a>
 
                 <div class="contact-card locations">
-                    <div class="contact-icon"><img src="media/iconoplace.webp" alt=""></div>
+                    <div class="contact-icon"><img loading="lazy" decoding="async" src="media/iconoplace.webp" alt=""></div>
                     <div class="contact-text">
                         <a href="https://maps.app.goo.gl/QKLxmTKF3CrspKj6A" target="_blank">
-                            <img src="media/us.png" class="flag-icon"> Gmarketing USA LLC<br>848 Brickell Ave, Suite 950, Miami, FL 33131 🇺🇸
+                            <img loading="lazy" decoding="async" src="media/us.png" class="flag-icon"> Gmarketing USA LLC<br>848 Brickell Ave, Suite 950, Miami, FL 33131 🇺🇸
                         </a>
                         <hr class="contact-divider">
                         <a href="https://maps.app.goo.gl/BeDQqKVXncaUHnqk6" target="_blank">
-                            <img src="media/co.png" class="flag-icon"> Gmarketing SAS<br>Calle 26 Norte # 5A-50, Cali-Colombia
+                            <img loading="lazy" decoding="async" src="media/co.png" class="flag-icon"> Gmarketing SAS<br>Calle 26 Norte # 5A-50, Cali-Colombia
                         </a>
                     </div>
                 </div>
 
                 <a class="contact-card clickllamar" href="tel:+573216319137">
-                    <div class="contact-icon"><img src="media/iconotel.webp" alt=""></div>
+                    <div class="contact-icon"><img loading="lazy" decoding="async" src="media/iconotel.webp" alt=""></div>
                     <div class="contact-text">+57 321 6319137</div>
                 </a>
             </div>
@@ -1322,7 +1325,7 @@
 
                 videoCarousel.on('click', '.big-play-button', function() {
                     var cardWrapper = $(this).closest('.vimeo-card-wrapper');
-                    var vimeoId = cardWrapper.data('vimeo-id');
+                    var vimeoId = cardWrapper.data('gm-video-id');
                     var posterLayer = cardWrapper.find('.poster-layer');
                     var placeholder = cardWrapper.find('.vimeo-placeholder')[0];
                     var controlsBar = cardWrapper.find('.custom-player-controls');

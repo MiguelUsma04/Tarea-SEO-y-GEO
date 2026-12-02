@@ -122,3 +122,8 @@ Después de subir un `.css`, `.js` o una imagen, borrar esas URLs de la caché:
 - sitemap.xml con lastmod 2026-12-01 en las 13 URLs; aviso a IndexNow enviado (200).
 - Velocidad del home (1-dic): las hojas de Google Fonts, Calendly, carrusel y selector de teléfono cargan sin bloquear (`media="print" onload`), y las 4 tipografías WOFF2 quedaron recortadas al rango latino + Latin Extendido-A + flechas (U+2190-2199) + ▶. Pesan unos 24 KB cada una (antes 44-76 KB). Si alguna página necesita otro carácter, volver a recortar desde `respaldo-2026-11-25/` o desde los .otf del sitio. Después de subir fuentes, purgar en Cloudflare las 4 URLs de /fonts/.
 - Probado y descartado: diferir GTM y el píxel de Meta. Baja el bloqueo a la mitad pero el puntaje solo sube 2-3 puntos y se pierden visitas de quien sale en los primeros segundos.
+
+## Avance 2-dic-2026
+
+- /kommo10x/ (landing de la pauta): sin reCAPTCHA (ningún formulario lo usaba); testimonios con `data-gm-video-id` (player.js de Vimeo insertaba cualquier `[data-vimeo-id]`); Calendly se carga al primer clic con `gmCalendlyPopup`; Turnstile se carga al tocar el formulario (`gm-turnstile.js?v=20261202`); 41 imágenes con `loading="lazy"` salvo logo y botón de WhatsApp; tipografías WOFF2 recortadas en `kommo10x/fonts/` y `style.css?v=20261202`. Lighthouse celular: puntaje 35-48 → 54, LCP 10,2-10,7 s → 4,1-4,5 s, peso 7,8 MB → 4,2 MB. Capturas antes/después idénticas.
+- `publicado/kommo10x/` ahora incluye style.css, gm-turnstile.js y fonts/ (antes solo estaba el HTML; el resto vive solo en el hosting).
